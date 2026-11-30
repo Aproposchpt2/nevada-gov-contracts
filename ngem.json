@@ -1,482 +1,10 @@
 {
   "source": "ngem",
   "state": "NV",
-  "generatedAt": "2026-11-09T13:59:54.989Z",
-  "count": 19,
+  "generatedAt": "2026-11-30T13:43:55.412Z",
+  "count": 20,
   "detail_fetched_count": 8,
   "bids": [
-    {
-      "id": "20828",
-      "bid_id": "20828",
-      "solicitation_no": "270020-TF Addendum 3",
-      "title": "Job Order Contracting",
-      "bid_type": "RFP",
-      "agency": "City of Las Vegas, Nevada",
-      "issue_date": "10/1/2026",
-      "close_date_raw": "11/9/2026 01:30 PM (PT)",
-      "close_date": "2026-11-09T20:30:00.000Z",
-      "due_in_days": 1,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20828&SourceType=1",
-      "status": "Open",
-      "description": null,
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [
-        {
-          "name": "JOC Instructions to Applicants.pdf",
-          "description": "Instructions for RFP participation and submittal of Proposals.",
-          "file_size": "613 KB",
-          "requires_login": true
-        },
-        {
-          "name": "JOC Supplemental Conditions .pdf",
-          "description": "Supplemental information, will be included in any contract as a result of this RFP.",
-          "file_size": "305 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Attachment 1 - Certification.pdf",
-          "description": "Required submittal - download and save this form prior to filling out. Completed form must be included in the Proposal - Response Attachment 1",
-          "file_size": "106 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Attachment 2 - Bidders Preference Affidavit.pdf",
-          "description": "Required submittal - download and save this form prior to filling out. Completed form must be included in the Proposal - Response Attachment 1",
-          "file_size": "47 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Addendum No 1 270020-TF.pdf",
-          "description": "Changing Proposal due date to 11/9/2026",
-          "file_size": "326 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Addendum No 2 270020-TF Job Order Contracting.pdf",
-          "description": "Addendum No 2 Questions and Answers",
-          "file_size": "387 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Project Details Proposal Format Rev Per Add No 2.pdf",
-          "description": "Project Details and Proposal Format Revised Per Addendum No 2",
-          "file_size": "382 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Sample JOC Contract Rev Per Add No 2.pdf",
-          "description": "Sample Contract Revised Per Addendum No 2",
-          "file_size": "802 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Addendum No. 3 270020-TF.pdf",
-          "description": "Addendum clarifying Response Attachment requirements.",
-          "file_size": "460 KB",
-          "requires_login": true
-        }
-      ],
-      "detail_fetched": false
-    },
-    {
-      "id": "20786",
-      "bid_id": "20786",
-      "solicitation_no": "ITB #26/27-10 Addendum 3",
-      "title": "601 S. Rock Blvd. (GAOB) Building Demolition",
-      "bid_type": "ITB (RTAA)",
-      "agency": "Reno-Tahoe Airport Authority",
-      "issue_date": "10/14/2026",
-      "close_date_raw": "11/9/2026 02:00 PM (PT)",
-      "close_date": "2026-11-09T21:00:00.000Z",
-      "due_in_days": 1,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20786&SourceType=1",
-      "status": "Open",
-      "description": "The Reno-Tahoe Airport Authority (RTAA) has issued this Invitation to Bid (ITB) with the sole purpose and intent of obtaining sealed bids (Bid) from qualified contractors (Contractor) for the abatement and demolition of the General Aviation Operations Building (GAOB) at 601 S. Rock Blvd. on Reno-Tahoe International Airport property.",
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [
-        {
-          "name": "Final_ITB 2627-10_601 S Rock Bldg Demo.pdf",
-          "description": "ITB #26/27-10 601 S. Rock Blvd. Building Demolition",
-          "file_size": "5.76 MB",
-          "requires_login": true
-        },
-        {
-          "name": "Final_Asbestos Report.pdf",
-          "description": "ITB #26/27-10 Asbestos Report",
-          "file_size": "6.74 MB",
-          "requires_login": true
-        },
-        {
-          "name": "Final_Original Plans.pdf",
-          "description": "ITB #26/27-10 Original Building Plans",
-          "file_size": "19.38 MB",
-          "requires_login": true
-        },
-        {
-          "name": "Addendum1_Final.pdf",
-          "description": "Addendum #1 - Pre-Bid Meeting",
-          "file_size": "2.92 MB",
-          "requires_login": true
-        },
-        {
-          "name": "Addendum #2_10.27.26.pdf",
-          "description": "Addendum #2 - Revised Bid Schedule, Bid Item Clarifications, Q&A",
-          "file_size": "947 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Addendum #3.pdf",
-          "description": "Addendum #3 - Bid Item A1 Clarification",
-          "file_size": "79 KB",
-          "requires_login": true
-        }
-      ],
-      "detail_fetched": true
-    },
-    {
-      "id": "20814",
-      "bid_id": "20814",
-      "solicitation_no": "608010-26 Addendum 4",
-      "title": "COTTONWOOD AVENUE PONDING MITIGATION AND SIM STREET IMPROVEMENT",
-      "bid_type": "Clark County BID",
-      "agency": "Clark County, Nevada",
-      "issue_date": "10/13/2026",
-      "close_date_raw": "11/10/2026 02:15 PM (PT)",
-      "close_date": "2026-11-10T21:15:00.000Z",
-      "due_in_days": 2,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20814&SourceType=1",
-      "status": "Open",
-      "description": null,
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [],
-      "detail_fetched": false
-    },
-    {
-      "id": "20796",
-      "bid_id": "20796",
-      "solicitation_no": "RFP #26/27-08",
-      "title": "REPOST: Gaming Concession",
-      "bid_type": "RFP",
-      "agency": "Reno-Tahoe Airport Authority",
-      "issue_date": "11/4/2026",
-      "close_date_raw": "11/11/2026 05:00 PM (PT)",
-      "close_date": "2026-11-12T00:00:00.000Z",
-      "due_in_days": 3,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20796&SourceType=1",
-      "status": "Open",
-      "description": "The RTAA has not received any responsible responses for Request for Proposals #26/27-08 Gaming Concession. In accordance with NRS §332.148, the RTAA intends to negotiate the contract without a competitive solicitation seven (7) days after publishing this notice. However, the RTAA will entertain any response that is submitted before the seven (7) days expire. Expiration is Wednesday, November 11, 2026, closing at 5:00 PM [PST].",
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [
-        {
-          "name": "RFP 2627-08_Gaming Concession_Final.pdf",
-          "description": "Original RFP #26/27-08",
-          "file_size": "3.49 MB",
-          "requires_login": true
-        },
-        {
-          "name": "Addendum #1_Final_8.27.26.pdf",
-          "description": "Addendum #1 to Original RFP #26/27-08",
-          "file_size": "5.47 MB",
-          "requires_login": true
-        },
-        {
-          "name": "Addendum #2_QA.pdf",
-          "description": "Addendum #2 to Original RFP #26/27-08",
-          "file_size": "145 KB",
-          "requires_login": true
-        }
-      ],
-      "detail_fetched": true
-    },
-    {
-      "id": "20827",
-      "bid_id": "20827",
-      "solicitation_no": "1797 Addendum 1",
-      "title": "4040 Losee Road Parkway Fire Alarm Upgrade",
-      "bid_type": "BID",
-      "agency": "City of North Las Vegas",
-      "issue_date": "10/21/2026",
-      "close_date_raw": "11/12/2026 11:00 AM (PT)",
-      "close_date": "2026-11-12T18:00:00.000Z",
-      "due_in_days": 4,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20827&SourceType=1",
-      "status": "Open",
-      "description": null,
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [],
-      "detail_fetched": false
-    },
-    {
-      "id": "20548",
-      "bid_id": "20548",
-      "solicitation_no": "26505",
-      "title": "RAPID RESPONSE CONSTRUCTION SERVICES 2026",
-      "bid_type": "BID",
-      "agency": "Clark County Water Reclamation District",
-      "issue_date": "10/6/2026",
-      "close_date_raw": "11/12/2026 02:00 PM (PT)",
-      "close_date": "2026-11-12T21:00:00.000Z",
-      "due_in_days": 4,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20548&SourceType=1",
-      "status": "Open",
-      "description": null,
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [],
-      "detail_fetched": false
-    },
-    {
-      "id": "20813",
-      "bid_id": "20813",
-      "solicitation_no": "5587-GS Addendum 2",
-      "title": "UNLV Greenspun College of Urban Affairs (GUA) Cooling Tower Repairs",
-      "bid_type": "BID",
-      "agency": "UNLV (NSHE-Business Center South)",
-      "issue_date": "9/21/2026",
-      "close_date_raw": "11/12/2026 02:00 PM (PT)",
-      "close_date": "2026-11-12T21:00:00.000Z",
-      "due_in_days": 4,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20813&SourceType=1",
-      "status": "Open",
-      "description": "PLEASE NOTE: FOR PUBLIC WORKS PROJECTS, A BIDDER MUST BE QUALIFIED AS A BIDDER WITH THE STATE PUBLIC WORKS DIVISION OF THE DEPARTMENT OF ADMINISTRATION FOR THE COST CATEGORY REQUIRED FOR THE PROJECT.",
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [
-        {
-          "name": "Addendum 2 (Q&A) BID NO. 5587 GUA Cooling Towers.pdf",
-          "description": "Addendum 2 (Q&A) and additional information.",
-          "file_size": "211 KB",
-          "requires_login": false
-        },
-        {
-          "name": "Addendum 1 (additional information) BID NO. 5587 GUA Cooling Towers.pdf",
-          "description": "Addendum 1 (additional information)",
-          "file_size": "515 KB",
-          "requires_login": false
-        },
-        {
-          "name": "5587-GS GUA Cooling Towers Bid Documents.pdf",
-          "description": "Bid Documents",
-          "file_size": "1.69 MB",
-          "requires_login": false
-        },
-        {
-          "name": "Attachment 9 Apprentice Availability Request Form.pdf",
-          "description": "Apprentice Availability Request Form",
-          "file_size": "266 KB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit A - Form Contract.pdf",
-          "description": "Form Contract",
-          "file_size": "512 KB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit B GUA - Mechanical Technical Scope.pdf",
-          "description": "Exhibit B GUA - Mechanical Technical Scope",
-          "file_size": "15.31 MB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit C UNLV Standards Tab B.pdf",
-          "description": "Exhibit C UNLV Standards Tab B",
-          "file_size": "48.21 MB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit D UNLV Standards Tab C.pdf",
-          "description": "Exhibit D UNLV Standards Tab C",
-          "file_size": "95.08 MB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit E Meeting Location Map.png",
-          "description": "Exhibit E Meeting Location Map",
-          "file_size": "3.28 MB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit F Marley NC8302EL2 Ser. No. 820823 - UNLV GUA Existing Tower Drawings.pdf",
-          "description": "Exhibit F - existing tower drawings",
-          "file_size": "1.39 MB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit G UNLV GUA - Marley NC8403MAN2 Cooling Tower Submittal_10-7-26.pdf",
-          "description": "Exhibit G - proposed new tower drawings",
-          "file_size": "3.12 MB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit H Q UNLV GUA Cooling Tower Parts - SCOPE.pdf",
-          "description": "Exhibit H - tower parts",
-          "file_size": "597 KB",
-          "requires_login": false
-        },
-        {
-          "name": "Exhibit I 00-1286B Marley NC8301-8312 Shop Assembly Manual.pdf",
-          "description": "Exhibit I - shop assembly manual",
-          "file_size": "9.97 MB",
-          "requires_login": false
-        }
-      ],
-      "detail_fetched": true
-    },
-    {
-      "id": "20838",
-      "bid_id": "20838",
-      "solicitation_no": "RFP 9141 Addendum 2",
-      "title": "TMCC - Learning Commons Furniture Walls",
-      "bid_type": "RFP",
-      "agency": "BCN Purchasing",
-      "issue_date": "10/22/2026",
-      "close_date_raw": "11/12/2026 02:00 PM (PT)",
-      "close_date": "2026-11-12T21:00:00.000Z",
-      "due_in_days": 4,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20838&SourceType=1",
-      "status": "Open",
-      "description": null,
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [],
-      "detail_fetched": false
-    },
-    {
-      "id": "20785",
-      "bid_id": "20785",
-      "solicitation_no": "27-101181 Addendum 3",
-      "title": "Digital Signage and Wayfinding System",
-      "bid_type": "RFI",
-      "agency": "Las Vegas Convention & Visitors Authority",
-      "issue_date": "9/30/2026",
-      "close_date_raw": "11/12/2026 04:00 PM (PT)",
-      "close_date": "2026-11-12T23:00:00.000Z",
-      "due_in_days": 4,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20785&SourceType=1",
-      "status": "Open",
-      "description": "This Addendum No. 3 extends the Close Date and Time to November 12, 2026 at 4:00 PM and provides a copy of the Las Vegas Convention Center Digital Screen Terms and Conditions, available in the \"Attachments\" tab of this RFI.",
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [
-        {
-          "name": "LVCVA Digital Signage Wayfinding RFI 27-101181.pdf",
-          "description": "Respondent Questionnaire",
-          "file_size": "377 KB",
-          "requires_login": false
-        },
-        {
-          "name": "LVCC_Digital_Signage_Asset_Inventory_Appendix_A.pdf",
-          "description": "LVCVA Digital Signage Asset Inventory",
-          "file_size": "131 KB",
-          "requires_login": false
-        },
-        {
-          "name": "LVCC_Digital Signage Ad Brochure_07.28.26.pdf",
-          "description": "LVCVA Digital Signage Ad Brochure",
-          "file_size": "4.58 MB",
-          "requires_login": false
-        },
-        {
-          "name": "Contract Terms and Conditions_ERP.pdf",
-          "description": "LVCVA Standard Contract Terms and Conditions",
-          "file_size": "298 KB",
-          "requires_login": false
-        },
-        {
-          "name": "LVCC Digital Screen T&Cs_12.20.21.pdf",
-          "description": "Las Vegas Convention Center Digital Screen Terms and Conditions",
-          "file_size": "129 KB",
-          "requires_login": false
-        }
-      ],
-      "detail_fetched": true
-    },
-    {
-      "id": "20733",
-      "bid_id": "20733",
-      "solicitation_no": "27-02",
-      "title": "Security Officer Services",
-      "bid_type": "RFP",
-      "agency": "Las Vegas-Clark County Library District",
-      "issue_date": "10/19/2026",
-      "close_date_raw": "11/13/2026 02:00 PM (PT)",
-      "close_date": "2026-11-13T21:00:00.000Z",
-      "due_in_days": 5,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20733&SourceType=1",
-      "status": "Open",
-      "description": null,
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [],
-      "detail_fetched": false
-    },
-    {
-      "id": "20792",
-      "bid_id": "20792",
-      "solicitation_no": "RFP 9144",
-      "title": "UNR - Traffic Control Services for Athletics",
-      "bid_type": "RFP",
-      "agency": "BCN Purchasing",
-      "issue_date": "11/2/2026",
-      "close_date_raw": "11/13/2026 02:00 PM (PT)",
-      "close_date": "2026-11-13T21:00:00.000Z",
-      "due_in_days": 5,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20792&SourceType=1",
-      "status": "Open",
-      "description": "All questions submitted prior to the Activity Date cut-off will be answered via this website by close of business on the specified date.",
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [
-        {
-          "name": "RFP 9144 Statement of Work.pdf",
-          "description": "RFP 9144 Statement of Work",
-          "file_size": "166 KB",
-          "requires_login": true
-        },
-        {
-          "name": "ITB RFP General Terms & Conditions - NEW 2025.pdf",
-          "description": "RFP General Terms & Conditions",
-          "file_size": "219 KB",
-          "requires_login": true
-        },
-        {
-          "name": "RFP Submission Instructions - NEW 2025.pdf",
-          "description": "RFP Proposal Instructions",
-          "file_size": "200 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Certification of Compliance 2025.pdf",
-          "description": "Certification of Compliance",
-          "file_size": "184 KB",
-          "requires_login": true
-        },
-        {
-          "name": "Exceptions Request 2025.pdf",
-          "description": "Exceptions Request",
-          "file_size": "319 KB",
-          "requires_login": true
-        }
-      ],
-      "detail_fetched": true
-    },
     {
       "id": "20605",
       "bid_id": "20605",
@@ -485,75 +13,118 @@
       "bid_type": "CC Dept of Aviation - Purchasing: Request for Bid",
       "agency": "Clark County Department of Aviation",
       "issue_date": "10/24/2026",
-      "close_date_raw": "11/16/2026 02:00 PM (PT)",
-      "close_date": "2026-11-16T21:00:00.000Z",
-      "due_in_days": 8,
+      "close_date_raw": "11/30/2026 02:00 PM (PT)",
+      "close_date": "2026-11-30T21:00:00.000Z",
+      "due_in_days": 1,
       "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20605&SourceType=1",
       "status": "Open",
       "description": null,
       "contact_name": null,
       "contact_email": null,
       "contact_phone": null,
-      "documents": [],
+      "documents": [
+        {
+          "name": "FORM - Disclosure of Ownership-Principal.pdf",
+          "description": "Disclosure Form - Must be completed and submitted within 24hrs of OWNER request",
+          "file_size": "105 KB",
+          "requires_login": true
+        },
+        {
+          "name": "FORM - Subcontractor Information.pdf",
+          "description": "Subcontractor Information - Must be completed and submitted within 24hrs of OWNER request",
+          "file_size": "83 KB",
+          "requires_login": true
+        },
+        {
+          "name": "Example Kiosk Image 1.jpg",
+          "description": "Image of Example Kiosk",
+          "file_size": "3.47 MB",
+          "requires_login": true
+        },
+        {
+          "name": "Example Kiosk Image 2.jpg",
+          "description": "Image of Example Kiosk",
+          "file_size": "2.81 MB",
+          "requires_login": true
+        },
+        {
+          "name": "Example Kiosk Image 3.jpg",
+          "description": "Image of Example Kiosk",
+          "file_size": "3.25 MB",
+          "requires_login": true
+        },
+        {
+          "name": "Example Kiosk Image 4.jpg",
+          "description": "Image of Example Kiosk",
+          "file_size": "2.65 MB",
+          "requires_login": true
+        }
+      ],
       "detail_fetched": false
     },
     {
-      "id": "20763",
-      "bid_id": "20763",
-      "solicitation_no": "IFB 117-27 R-12, R-17, and PS-8A Rehabilitation",
-      "title": "R-12, R-17, and PS-8A Rehabilitation",
-      "bid_type": "BID",
-      "agency": "City of Henderson",
-      "issue_date": "10/22/2026",
-      "close_date_raw": "11/17/2026 09:00 AM (PT)",
-      "close_date": "2026-11-17T16:00:00.000Z",
-      "due_in_days": 9,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20763&SourceType=1",
+      "id": "20787",
+      "bid_id": "20787",
+      "solicitation_no": "REQUEST FOR QUOTE: FY27-0053",
+      "title": "Sale of Surplus Trespa Panels",
+      "bid_type": "CC Dept of Aviation - Purchasing: Request for Quote",
+      "agency": "Clark County Department of Aviation",
+      "issue_date": "11/4/2026",
+      "close_date_raw": "11/30/2026 02:00 PM (PT)",
+      "close_date": "2026-11-30T21:00:00.000Z",
+      "due_in_days": 1,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20787&SourceType=1",
       "status": "Open",
-      "description": "The project improvements consist of the rehabilitation of Reservoirs R-12 and R-17, including structural repairs, replacement of tank appurtenances, and recoating the reservoirs. The surge tank at PS-8A will also be rehabilitated. Engineer's Estimate: $7,815,730.00",
+      "description": "CLARK COUNTY DEPARTMENT OF AVIATION",
       "contact_name": null,
       "contact_email": null,
       "contact_phone": null,
       "documents": [
         {
-          "name": "COH_R12_R17_PS-8A_100perc_Specifications.pdf",
-          "description": "Specifications",
-          "file_size": "11.69 MB",
+          "name": "Trespa 1.png",
+          "description": "Image of actual product offered",
+          "file_size": "4.60 MB",
           "requires_login": true
         },
         {
-          "name": "COH_R12_R17_PS-8A_100perc_Drawings.pdf",
-          "description": "Drawings",
-          "file_size": "38.85 MB",
+          "name": "Trespa 2.png",
+          "description": "Image of actual product offered",
+          "file_size": "5.84 MB",
           "requires_login": true
         },
         {
-          "name": "R-12_R-17_PS-8A_Site Visit Info_20261102.pdf",
-          "description": "Site Visit Info",
-          "file_size": "1.92 MB",
+          "name": "Trespa 3.png",
+          "description": "Image of actual product offered",
+          "file_size": "5.79 MB",
           "requires_login": true
         },
         {
-          "name": "COH NGEM Supplier User Guide (Rev 12-2016).pdf",
-          "description": "COH NGEM Supplier User Guide (Rev 12-2016)",
-          "file_size": "337 KB",
+          "name": "Trespa 4.png",
+          "description": "Image of product label: Trespa Mid Grey",
+          "file_size": "5.06 MB",
+          "requires_login": true
+        },
+        {
+          "name": "Trespa 5.png",
+          "description": "Image of product label: Trespa Aluminium Grey",
+          "file_size": "6.09 MB",
           "requires_login": true
         }
       ],
       "detail_fetched": true
     },
     {
-      "id": "20782",
-      "bid_id": "20782",
-      "solicitation_no": "608088 Addendum 3",
-      "title": "LVMPD SNCTC Audio/Visual Equipment Modernization",
-      "bid_type": "RFP",
-      "agency": "Las Vegas Metropolitan Police",
-      "issue_date": "10/5/2026",
-      "close_date_raw": "11/17/2026 10:00 AM (PT)",
-      "close_date": "2026-11-17T17:00:00.000Z",
-      "due_in_days": 9,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20782&SourceType=1",
+      "id": "20866",
+      "bid_id": "20866",
+      "solicitation_no": "BID NO. 608079-26 Addendum 2",
+      "title": "ANNUAL REQUIREMENTS CONTRACT FOR LANDSCAPE AND GROUNDS MAINTENANCE FOR SEARCHLIGHT & LAUGHLIN PARKS & FACILITIES",
+      "bid_type": "Clark County BID",
+      "agency": "Clark County, Nevada",
+      "issue_date": "11/5/2026",
+      "close_date_raw": "11/30/2026 03:00 PM (PT)",
+      "close_date": "2026-11-30T22:00:00.000Z",
+      "due_in_days": 1,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20866&SourceType=1",
       "status": "Open",
       "description": null,
       "contact_name": null,
@@ -563,17 +134,131 @@
       "detail_fetched": false
     },
     {
-      "id": "20768",
-      "bid_id": "20768",
-      "solicitation_no": "260232-DG Addendum 2",
-      "title": "RCC and Health and Wellness Center",
+      "id": "20817",
+      "bid_id": "20817",
+      "solicitation_no": "010895",
+      "title": "3304L Meranto Pumping Station Sewer Lateral Installation",
+      "bid_type": "BID",
+      "agency": "Las Vegas Valley Water District",
+      "issue_date": "11/10/2026",
+      "close_date_raw": "12/1/2026 10:00 AM (PT)",
+      "close_date": "2026-12-01T17:00:00.000Z",
+      "due_in_days": 2,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20817&SourceType=1",
+      "status": "Open",
+      "description": "Las Vegas Valley Water District invites qualified firms (Bidders) to submit Bids for the following Work, see Contract Documents for full details:",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "3304L Contract Documents 010895.pdf",
+          "description": "Contract Documents",
+          "file_size": "83.99 MB",
+          "requires_login": true
+        },
+        {
+          "name": "3304L Drawings 010895.pdf",
+          "description": "Drawings",
+          "file_size": "13.48 MB",
+          "requires_login": true
+        },
+        {
+          "name": "00 41 00 Bidder Statement of Authority 010895.pdf",
+          "description": "Bidder Statement of Authority",
+          "file_size": "97 KB",
+          "requires_login": true
+        },
+        {
+          "name": "00 41 10 Bid Bond 010895.pdf",
+          "description": "Bid Bond",
+          "file_size": "114 KB",
+          "requires_login": true
+        },
+        {
+          "name": "00 43 35 Five Percent 010895.pdf",
+          "description": "Five Percent Subcontractor Information Form",
+          "file_size": "85 KB",
+          "requires_login": true
+        },
+        {
+          "name": "00 43 36 Two Hour Subcontractor Information 010895.pdf",
+          "description": "Two Hour Subcontractor Information",
+          "file_size": "88 KB",
+          "requires_login": true
+        },
+        {
+          "name": "00 43 37 Supplier Information Form 010895.pdf",
+          "description": "Supplier Information Form",
+          "file_size": "85 KB",
+          "requires_login": true
+        },
+        {
+          "name": "00 43 40 Security Checklist 010895.pdf",
+          "description": "Security Checklist",
+          "file_size": "150 KB",
+          "requires_login": true
+        },
+        {
+          "name": "00 45 00 Bidder Project Management Team Qualifications 010895.pdf",
+          "description": "Bidder Project Management Team Qualifications",
+          "file_size": "305 KB",
+          "requires_login": true
+        },
+        {
+          "name": "00 45 46 Affidavit Pertaining to Preference Eligibility 010895.pdf",
+          "description": "Affidavit Pertaining to Preference Eligibility",
+          "file_size": "112 KB",
+          "requires_login": true
+        }
+      ],
+      "detail_fetched": true
+    },
+    {
+      "id": "20848",
+      "bid_id": "20848",
+      "solicitation_no": "RFP 916-CM Addendum 1",
+      "title": "CORPORATE REAL ESTATE ADVISORY FIRM SERVICES",
       "bid_type": "RFP",
-      "agency": "City of Las Vegas, Nevada",
-      "issue_date": "10/7/2026",
-      "close_date_raw": "11/17/2026 01:30 PM (PT)",
-      "close_date": "2026-11-17T20:30:00.000Z",
-      "due_in_days": 9,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20768&SourceType=1",
+      "agency": "UNLV (NSHE-Business Center South)",
+      "issue_date": "10/20/2026",
+      "close_date_raw": "12/1/2026 03:00 PM (PT)",
+      "close_date": "2026-12-01T22:00:00.000Z",
+      "due_in_days": 2,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20848&SourceType=1",
+      "status": "Open",
+      "description": "UNLV invites interested parties to submit a Proposal for a Corporate Real Estate Advisory Firm. Proposals must be submitted through the NGEM, Nevada Government eMarketplace at www.ngemnv.com. All documents are accessible via the \"Attachments\" tab. Questions about the RFP process or the scope of the solicitation should be submitted via the \"Questions\" tab by the noted question cutoff date and time.",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "916-CM Real Estate Advisory Firm FINAL.pdf",
+          "description": "RFP 916-CM Document",
+          "file_size": "2.20 MB",
+          "requires_login": false
+        },
+        {
+          "name": "916-CM Addendum 1 Final.pdf",
+          "description": "Addendum #1",
+          "file_size": "175 KB",
+          "requires_login": false
+        }
+      ],
+      "detail_fetched": true
+    },
+    {
+      "id": "20886",
+      "bid_id": "20886",
+      "solicitation_no": "013869 Addendum 1",
+      "title": "3871S RMWTF WATER QUALITY OFFICE REMODEL",
+      "bid_type": "BID",
+      "agency": "Las Vegas Valley Water District",
+      "issue_date": "11/18/2026",
+      "close_date_raw": "12/3/2026 10:00 AM (PT)",
+      "close_date": "2026-12-03T17:00:00.000Z",
+      "due_in_days": 4,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20886&SourceType=1",
       "status": "Open",
       "description": null,
       "contact_name": null,
@@ -583,128 +268,181 @@
       "detail_fetched": false
     },
     {
-      "id": "20821",
-      "bid_id": "20821",
-      "solicitation_no": "608087-26 Addendum 5",
-      "title": "LAS VEGAS BOULEVARD - FLAMINGO ROAD TO SPRING MOUNTAIN ROAD (PHASE G) AND FLAMINGO ROAD - I-15 TO KOVAL LANE",
+      "id": "20857",
+      "bid_id": "20857",
+      "solicitation_no": "RFP27015TCG Addendum 1",
+      "title": "Solutions for Students with Significant Cognitive Disabilities",
+      "bid_type": "CCSD Opportunities",
+      "agency": "Clark County School District Purchasing",
+      "issue_date": "10/15/2026",
+      "close_date_raw": "12/3/2026 01:00 PM (PT)",
+      "close_date": "2026-12-03T20:00:00.000Z",
+      "due_in_days": 4,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20857&SourceType=1",
+      "status": "Open",
+      "description": "Clark County School District is soliciting _ Solutions for Students with Significant Cognitive Disabilities",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "Euna Procurment Instructions - RFP 27015TCG.docx",
+          "description": "Euna Bonfire Instructions",
+          "file_size": "1.18 MB",
+          "requires_login": false
+        },
+        {
+          "name": "Addendum No. 1 - RFP 27015TCG- Q and A.docx",
+          "description": "Addendum No.1 - Questions and Answers",
+          "file_size": "1.18 MB",
+          "requires_login": false
+        }
+      ],
+      "detail_fetched": true
+    },
+    {
+      "id": "20865",
+      "bid_id": "20865",
+      "solicitation_no": "2026-13",
+      "title": "Water Service Replacements-Endora Way",
+      "bid_type": "BID",
+      "agency": "Boulder City, Nevada",
+      "issue_date": "11/17/2026",
+      "close_date_raw": "12/3/2026 02:00 PM (PT)",
+      "close_date": "2026-12-03T21:00:00.000Z",
+      "due_in_days": 4,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20865&SourceType=1",
+      "status": "Open",
+      "description": null,
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [],
+      "detail_fetched": false
+    },
+    {
+      "id": "20902",
+      "bid_id": "20902",
+      "solicitation_no": "27300240 Addendum 3",
+      "title": "Carson River Trail System Phase IV Riverview Trailhead",
+      "bid_type": "BID",
+      "agency": "Carson City, Nevada",
+      "issue_date": "11/3/2026",
+      "close_date_raw": "12/3/2026 02:00 PM (PT)",
+      "close_date": "2026-12-03T21:00:00.000Z",
+      "due_in_days": 4,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20902&SourceType=1",
+      "status": "Open",
+      "description": "Carson City invites qualified firms to submit sealed bids for the below referenced project. Sealed bids must be submitted in accordance with the bid documents, drawings and plans, specifications, and special conditions related hereto. The U.S. Department of Labor Wage & Hour Division agreed to adoption of Nevada’s prevailing wage rates for Davis-Bacon Highway, Heavy, and Building Wage Determinations. Therefore,",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "CC-BID-01 Vendor Information.pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | Due at award of contract.",
+          "file_size": "1.32 MB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-03 Conflict of Interest Disclosures.pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | Due at award of contract.",
+          "file_size": "859 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-05 Certified Payroll Certification of Authorization & Understanding.pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | Due at award of contract.",
+          "file_size": "848 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-06 Subcontractors, Suppliers, & Subconsultants Bidding (non-DBE).pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | Due via VPM at award of contract.",
+          "file_size": "1.94 MB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-07 5% Subcontractor Information.pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | N/A",
+          "file_size": "823 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-08 Bid Bond.pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | N/A",
+          "file_size": "826 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-10 1% Subcontractor Information.pdf",
+          "description": "Bidder/Prime Contractor | Due from the three lowest bidders within two hours of bid opening; Email to cakers@carsoncity.gov (This document may be submitted with the bid.) Subcontractor | N/A",
+          "file_size": "853 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-11 Affidavit Regarding Debarment & Suspension 23 USC 112(c).pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | Due at award of contract.",
+          "file_size": "290 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-12 Debarment & Suspension Certification.pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | Due at award of contract.",
+          "file_size": "911 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-BID-13 Lobbying Certification & Disclosure.pdf",
+          "description": "Bidder/Prime Contractor | Due at bid. Subcontractor | Due at award of contract.",
+          "file_size": "1009 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-REF-01 Instructions to Bidders PARKS-Federal.pdf",
+          "description": "Reference Document",
+          "file_size": "276 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-REF-02 General Conditions.pdf",
+          "description": "Reference Document",
+          "file_size": "924 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-REF-03 Construction Independent Contractor Agreement.pdf",
+          "description": "Reference Document",
+          "file_size": "476 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-REF-04 Contract Award Information.pdf",
+          "description": "Reference Document",
+          "file_size": "245 KB",
+          "requires_login": false
+        },
+        {
+          "name": "CC-REF-05 Required Postings & Notices.pdf",
+          "description": "Reference Document",
+          "file_size": "212 KB",
+          "requires_login": false
+        }
+      ],
+      "detail_fetched": true
+    },
+    {
+      "id": "20894",
+      "bid_id": "20894",
+      "solicitation_no": "608021-26 Addendum 3",
+      "title": "PARADISE PARK TENNIS COURT CONVERSION PARADISE PARK DOG RUNS",
       "bid_type": "Clark County BID",
       "agency": "Clark County, Nevada",
       "issue_date": "10/14/2026",
-      "close_date_raw": "11/17/2026 02:15 PM (PT)",
-      "close_date": "2026-11-17T21:15:00.000Z",
+      "close_date_raw": "12/8/2026 02:15 PM (PT)",
+      "close_date": "2026-12-08T21:15:00.000Z",
       "due_in_days": 9,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20821&SourceType=1",
-      "status": "Open",
-      "description": "Clark County invites qualified firms or individuals to submit bids. Questions regarding this bid must be directed to the Bid Contact listed in this bid. The work will generally consist of improvements on Las Vegas Boulevard from Flamingo Road to Spring Mountain Road for a length of approximately one mile. The project includes cold planing, plantmix bituminous surface, UTACS, pedestrian protection device installation, curb and gutter reconstruction, sidewalk, sidewalk reconstruction/widening, sidewalk ramps, median reconstruction, bus turnouts, street lights and Smart poles, LED landscape lighting conversion, landscaping/irrigation modifications, traffic signal modifications at 6 intersections, utility adjustments, storm sewer facilities, pavement markings, signing, power and communication system installation and connection to new Smart poles. The work also includes a installation of a new waterline for the entire project length along Las Vegas Boulevard to replace an existing waterline for the Las Vegas Valley Water District. The Work also includes improvements to Flamingo Road from I-15 to Koval Lane, for a length of approximately three quarters of a mile. The Work will generally consist of improvements including curb and gutter, removing and replacing damaged sidewalk for Americans with Disabilities Act (ADA) current standards, traffic signal modifications including detector loop installation, utility adjustments, cold planing, plantmix bituminous surface, UTACS, storm drain installation, permanent striping and signing, and street lighting LED luminaires.",
-      "contact_name": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "documents": [
-        {
-          "name": "608087-26 ad5_sdj.pdf",
-          "description": "608087-26 - Addendum No. 5",
-          "file_size": "396 KB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 ad4_sdj.pdf",
-          "description": "608087-26 - Addendum No. 4",
-          "file_size": "1.14 MB",
-          "requires_login": true
-        },
-        {
-          "name": "608010-26 ad3_sdj.pdf",
-          "description": "608087-26 - Addendum No. 3",
-          "file_size": "1.01 MB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 ad2_sdj.pdf",
-          "description": "608087-26 - Addendum No. 2",
-          "file_size": "36.30 MB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 ad1_sdj.pdf",
-          "description": "608087-26 - Addendum No. 1",
-          "file_size": "457 KB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26_sdj.pdf",
-          "description": "608087-26 - Bid Document",
-          "file_size": "21.27 MB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 - Plans.pdf",
-          "description": "608087-26 - Plans",
-          "file_size": "128.43 MB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 - Geotechnical Report.pdf",
-          "description": "608087-26 - Geotechnical Report",
-          "file_size": "17.14 MB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 Bid Attachment 1 - Bid Bond_sdj.pdf",
-          "description": "608087-26 Bid Attachment 1 - Bid Bond",
-          "file_size": "82 KB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 Bid Attachment 2 - 5% Subcontractors List_sdj.pdf",
-          "description": "608087-26 Bid Attachment 2 - 5% Subcontractors List",
-          "file_size": "104 KB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 Bid Attachment 3 - 1% Designation of Subcontractors_sdj.pdf",
-          "description": "608087-26 Bid Attachment 3 - 1% Designation of Subcontractors",
-          "file_size": "107 KB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 Bid Attachment 4 - Affidavit Pertaining to Preference of Eligibility_sdj.pdf",
-          "description": "608087-26 Bid Attachment 4 - Affidavit Pertaining to Preference of Eligibility",
-          "file_size": "90 KB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 Bidder's Statement of Authority to Submit Bid_sdj.pdf",
-          "description": "608087-26 Bidder's Statement of Authority to Submit Bid",
-          "file_size": "136 KB",
-          "requires_login": true
-        },
-        {
-          "name": "608087-26 Disclosure of Ownership_sdj.pdf",
-          "description": "608087-26 Disclosure of Ownership",
-          "file_size": "81 KB",
-          "requires_login": true
-        },
-        {
-          "name": "FRR_DES.dwg",
-          "description": "FRR_DES.dwg",
-          "file_size": "2.21 MB",
-          "requires_login": true
-        }
-      ],
-      "detail_fetched": true
-    },
-    {
-      "id": "20724",
-      "bid_id": "20724",
-      "solicitation_no": "608084-26",
-      "title": "ANNUAL REQUIREMENTS CONTRACT FOR SAND, SILT & DECORATIVE ROCKS COUNTYWIDE",
-      "bid_type": "Clark County BID",
-      "agency": "Clark County, Nevada",
-      "issue_date": "10/29/2026",
-      "close_date_raw": "11/17/2026 03:00 PM (PT)",
-      "close_date": "2026-11-17T22:00:00.000Z",
-      "due_in_days": 9,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20724&SourceType=1",
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20894&SourceType=1",
       "status": "Open",
       "description": null,
       "contact_name": null,
@@ -714,56 +452,280 @@
       "detail_fetched": false
     },
     {
-      "id": "20829",
-      "bid_id": "20829",
-      "solicitation_no": "608147-26 Addendum 1",
-      "title": "ANNUAL REQUIREMENTS CONTRACT FOR PREVENTATIVE MAINTENANCE, REPAIR AND REPLACEMENT OF SECTIONAL OVERHEAD, ROLLING STEEL (COIL), FOUR-FOLD AND HIGH-SPEED ROLLING DOORS COUNTYWIDE",
+      "id": "20887",
+      "bid_id": "20887",
+      "solicitation_no": "608039-26 Addendum 3",
+      "title": "Federal Project Number: CM-0003-(372) Streetlight LED Upgrades Phase 6",
       "bid_type": "Clark County BID",
       "agency": "Clark County, Nevada",
-      "issue_date": "10/28/2026",
-      "close_date_raw": "11/17/2026 03:00 PM (PT)",
-      "close_date": "2026-11-17T22:00:00.000Z",
+      "issue_date": "9/24/2026",
+      "close_date_raw": "12/8/2026 02:15 PM (PT)",
+      "close_date": "2026-12-08T21:15:00.000Z",
       "due_in_days": 9,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20829&SourceType=1",
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20887&SourceType=1",
       "status": "Open",
-      "description": "Clark County invites qualified firms or individuals to submit bids for PREVENTATIVE MAINTENANCE, REPAIR AND REPLACEMENT OF SECTIONAL OVERHEAD, ROLLING STEEL (COIL), FOUR-FOLD AND HIGH-SPEED ROLLING DOORS COUNTYWIDE",
+      "description": "Clark County invites qualified firms or individuals to submit bids. Questions regarding this bid must be directed to the Bid Contact listed in this bid. The contract is for the purchase of BAA and BABA compliant Streetlight LED Fixtures throughout residential areas across the Las Vegas Valley.",
       "contact_name": null,
       "contact_email": null,
       "contact_phone": null,
       "documents": [
         {
-          "name": "608147-26 Bidder's Statement of Authority to Submit Bid_cg.pdf",
-          "description": "608147-26 Bidder's Statement of Authority to Submit Bid",
+          "name": "608039-26 ad3_sdj.pdf",
+          "description": "608039-26 - Addendum No. 3",
+          "file_size": "454 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608039-26 ad2_sdj.pdf",
+          "description": "608039-26 - Addendum No. 2",
+          "file_size": "628 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608039-26 ad1_sdj.pdf",
+          "description": "608039-26 - Addendum No. 1",
+          "file_size": "451 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608039-26_sdj.pdf",
+          "description": "68039-26 - Bid Document",
+          "file_size": "645 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608039-26 Bid Attachment 1 - Debarment.pdf",
+          "description": "608039-26 Bid Attachment 1 - Debarment",
+          "file_size": "308 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608039-26 Bid Attachment 2- Lobbying Complete.pdf",
+          "description": "608039-26 Bid Attachment 2- Lobbying Complete",
+          "file_size": "332 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608039-26 Bidder's Statement of Authority to Submit Bid.pdf",
+          "description": "608039-26 Bidder's Statement of Authority to Submit Bid",
+          "file_size": "106 KB",
+          "requires_login": true
+        },
+        {
+          "name": "The Office of the Labor Commissioner Contact Information.pdf",
+          "description": "The Office of the Labor Commissioner Contact Information",
+          "file_size": "26 KB",
+          "requires_login": false
+        }
+      ],
+      "detail_fetched": true
+    },
+    {
+      "id": "20753",
+      "bid_id": "20753",
+      "solicitation_no": "608080-26",
+      "title": "ANNUAL REQUIREMENTS CONTRACT FOR LANDSCAPE & GROUNDS MAINTENANCE FOR THE COLORADO RIVER HERITAGE GREENWAY PARK & TRAILS",
+      "bid_type": "Clark County BID",
+      "agency": "Clark County, Nevada",
+      "issue_date": "11/19/2026",
+      "close_date_raw": "12/8/2026 03:00 PM (PT)",
+      "close_date": "2026-12-08T22:00:00.000Z",
+      "due_in_days": 9,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20753&SourceType=1",
+      "status": "Open",
+      "description": null,
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [],
+      "detail_fetched": false
+    },
+    {
+      "id": "20899",
+      "bid_id": "20899",
+      "solicitation_no": "26.MWB241.C1-BM Addendum 1",
+      "title": "CMAR Civic Center Building A 4th Floor & Building B 3rd Floor Tenant Improvement",
+      "bid_type": "RFP",
+      "agency": "City of Las Vegas, Nevada",
+      "issue_date": "11/17/2026",
+      "close_date_raw": "12/9/2026 01:30 PM (PT)",
+      "close_date": "2026-12-09T20:30:00.000Z",
+      "due_in_days": 10,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20899&SourceType=1",
+      "status": "Open",
+      "description": null,
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "Instructions to Applicants CMAR.pdf",
+          "description": "Instructions for RFP participation and submittal of Proposals.",
+          "file_size": "193 KB",
+          "requires_login": true
+        },
+        {
+          "name": "26.MWB241.C1-BM Project Details & Proposal Format.pdf",
+          "description": "Project-specific information including evaluation criteria and guidelines for Proposal content.",
+          "file_size": "194 KB",
+          "requires_login": true
+        },
+        {
+          "name": "26.MWB241.C1-BM SAMPLE Pre-Construction Contract.pdf",
+          "description": "Terms, conditions and specifications that will govern any contract resulting from this solicitation.",
+          "file_size": "334 KB",
+          "requires_login": true
+        },
+        {
+          "name": "26.MWB241.C1-BM SAMPLE CMAR Construction Contract.pdf",
+          "description": "Terms, conditions and specifications that will govern any contract resulting from this solicitation.",
+          "file_size": "542 KB",
+          "requires_login": true
+        },
+        {
+          "name": "26.MWB241.C1-BM 4th Floor Bldg A Drawings.pdf",
+          "description": "Fourth (4th) floor Building A Drawings.",
+          "file_size": "1.34 MB",
+          "requires_login": true
+        },
+        {
+          "name": "26.MWB241.C1-BM 3rd Floor Bldg B Drawings.pdf",
+          "description": "Third (3rd) floor Building B Drawings.",
+          "file_size": "903 KB",
+          "requires_login": true
+        },
+        {
+          "name": "Construction Bond Forms.pdf",
+          "description": "Examples of the bonds that will be required upon award of a construction contract.",
+          "file_size": "151 KB",
+          "requires_login": true
+        },
+        {
+          "name": "Attachment 1 - Certification.pdf",
+          "description": "Required submittal - download and save this form prior to filling it out. Completed form must be included in the Proposal.",
+          "file_size": "74 KB",
+          "requires_login": true
+        },
+        {
+          "name": "Attachment 2 - Example Projects.pdf",
+          "description": "Required submittal - download and save this form prior to filling it out. Completed form must be included in the Proposal.",
+          "file_size": "2.10 MB",
+          "requires_login": true
+        },
+        {
+          "name": "Attachment 3 - Key Personnel.pdf",
+          "description": "Required submittal - download and save this form prior to filling it out. Completed form must be included in the Proposal.",
           "file_size": "109 KB",
           "requires_login": true
         },
         {
-          "name": "608147-26_cg.pdf",
-          "description": "608147-26 BID DOCUMENT",
-          "file_size": "839 KB",
+          "name": "Attachment 4 - Bidders Preference Affidavit.pdf",
+          "description": "Download and save this form prior to filling it out. Proposals received without a completed Affidavit will not be eligible for the bidders preference.",
+          "file_size": "28 KB",
           "requires_login": true
         },
         {
-          "name": "608147-26 ad1_cg.pdf",
-          "description": "608147-26 Addendum No. 1",
-          "file_size": "551 KB",
+          "name": "Addendum No. 1 26.MWB241.C1-BM.pdf",
+          "description": "Addendum No. 1 pre-proposal meeting and site walk sign in sheet; along with answering Question 1 .",
+          "file_size": "1.15 MB",
+          "requires_login": true
+        }
+      ],
+      "detail_fetched": false
+    },
+    {
+      "id": "20897",
+      "bid_id": "20897",
+      "solicitation_no": "608108-26 Addendum 2",
+      "title": "WARM SPRINGS ROAD - LAS VEGAS BOULEVARD TO PECOS ROAD",
+      "bid_type": "Clark County BID",
+      "agency": "Clark County, Nevada",
+      "issue_date": "11/10/2026",
+      "close_date_raw": "12/9/2026 02:15 PM (PT)",
+      "close_date": "2026-12-09T21:15:00.000Z",
+      "due_in_days": 10,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20897&SourceType=1",
+      "status": "Open",
+      "description": "Clark County invites qualified firms or individuals to submit bids. Questions regarding this bid must be directed to the Bid Contact listed in this bid. The work to be performed under this Contract shall consist of furnishing all labor, materials, transportation and services for the construction of Warm Springs Road from Las Vegas Boulevard to Pecos Road. The improvements generally consist of 1” milling, UTACS overlay, Plantmix Bituminous surface overlay, full-depth replacement of asphalt pavement with proof rolling the existing aggregate base, Americans with Disabilities Acts (ADA) improvements to existing substandard sidewalk ramps and sidewalk panels, concrete L-curb and gutter, concrete cross gutter, construct tack-on median islands at various locations, landscape rocks, traffic signal installation, improvements and modifications to existing signals and associated appurtenances, ITS conduit, pull boxes, pavement markings; replacement of existing traffic signs; streetlights; vertical adjustments of utility covers; and other necessary appurtenances and improvements required to make a good, complete, and serviceable project within the existing right-of-way.",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "608108-26 ad2_sdj.pdf",
+          "description": "608108-26 - Addendum No. 2",
+          "file_size": "11.76 MB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26 ad1_sdj.pdf",
+          "description": "608108-26 - Addendum No. 1",
+          "file_size": "445 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26_sdj.pdf",
+          "description": "608108-26 - Bid Document",
+          "file_size": "8.46 MB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26 - Plans.pdf",
+          "description": "608108-26 - Plans",
+          "file_size": "49.38 MB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26 Bid Attachment 1 - Bid Bond_sdj.pdf",
+          "description": "608108-26 Bid Attachment 1 - Bid Bond",
+          "file_size": "81 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26 Bid Attachment 2 - 5% Subcontractors List_sdj.pdf",
+          "description": "608108-26 Bid Attachment 2 - 5% Subcontractors List",
+          "file_size": "104 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26 Bid Attachment 3 - 1% Designation of Subcontractors_sdj.pdf",
+          "description": "608108-26 Bid Attachment 3 - 1% Designation of Subcontractors",
+          "file_size": "106 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26 Bid Attachment 4 - Affidavit Pertaining to Preference of Eligibility_sdj.pdf",
+          "description": "608108-26 Bid Attachment 4 - Affidavit Pertaining to Preference of Eligibility",
+          "file_size": "89 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26 Bidder's Statement of Authority to Submit Bid_sdj.pdf",
+          "description": "608108-26 Bidder's Statement of Authority to Submit Bid",
+          "file_size": "135 KB",
+          "requires_login": true
+        },
+        {
+          "name": "608108-26 Disclosure of Ownership_sdj.pdf",
+          "description": "608108-26 Disclosure of Ownership",
+          "file_size": "81 KB",
           "requires_login": true
         }
       ],
       "detail_fetched": true
     },
     {
-      "id": "20756",
-      "bid_id": "20756",
-      "solicitation_no": "015169",
-      "title": "Resilient Seated Gate Valves",
+      "id": "20092",
+      "bid_id": "20092",
+      "solicitation_no": "26.MWA154.C1-SK",
+      "title": "Cheyenne Avenue Bus Turnouts",
       "bid_type": "BID",
-      "agency": "Las Vegas Valley Water District",
-      "issue_date": "10/27/2026",
-      "close_date_raw": "11/18/2026 10:00 AM (PT)",
-      "close_date": "2026-11-18T17:00:00.000Z",
-      "due_in_days": 10,
-      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20756&SourceType=1",
+      "agency": "City of Las Vegas, Nevada",
+      "issue_date": "11/10/2026",
+      "close_date_raw": "12/14/2026 01:30 PM (PT)",
+      "close_date": "2026-12-14T20:30:00.000Z",
+      "due_in_days": 15,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20092&SourceType=1",
       "status": "Open",
       "description": null,
       "contact_name": null,
@@ -771,6 +733,319 @@
       "contact_phone": null,
       "documents": [],
       "detail_fetched": false
+    },
+    {
+      "id": "20901",
+      "bid_id": "20901",
+      "solicitation_no": "3019 Addendum 2",
+      "title": "CONSTRUCTION CONTRACTS - TSA Innovation Checkpoint Renovation",
+      "bid_type": "CC Dept of Aviation - Construction/Engineering: Request for Bid",
+      "agency": "Clark County Department of Aviation",
+      "issue_date": "11/10/2026",
+      "close_date_raw": "12/15/2026 01:30 PM (PT)",
+      "close_date": "2026-12-15T20:30:00.000Z",
+      "due_in_days": 16,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20901&SourceType=1",
+      "status": "Open",
+      "description": null,
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "1. 3019 - Volume One - Cover_Index_Instructions to Bidders.pdf",
+          "description": "1. 3019 - Volume One - Cover_Index_Instructions to Bidders",
+          "file_size": "589 KB",
+          "requires_login": false
+        },
+        {
+          "name": "2. 3019 - ITB_Attachment A_SMWDBE Part 1.pdf",
+          "description": "2. 3019 - ITB_Attachment A_SMWDBE Part 1",
+          "file_size": "74 KB",
+          "requires_login": false
+        },
+        {
+          "name": "3. 3019 - ITB_Attachment B_SMWDBE Part 2.pdf",
+          "description": "3. 3019 - ITB_Attachment B_SMWDBE Part 2",
+          "file_size": "668 KB",
+          "requires_login": false
+        },
+        {
+          "name": "4. 3019 - ITB_Attachment C_DESIGNATION OF SUBCONTRACTORS 1% LIST.pdf",
+          "description": "4. 3019 - ITB_Attachment C_DESIGNATION OF SUBCONTRACTORS 1% LIST",
+          "file_size": "217 KB",
+          "requires_login": false
+        },
+        {
+          "name": "5. 3019 - ITB_Attachment D_AFFIDAVIT PERTAINING TO PREFERENCE ELIGIBILITY.pdf",
+          "description": "5. 3019 - ITB_Attachment D_AFFIDAVIT PERTAINING TO PREFERENCE ELIGIBILITY",
+          "file_size": "794 KB",
+          "requires_login": false
+        },
+        {
+          "name": "6. 3019 - ITB_Attachment E_SMWD BUSINESS ENTERPRISE UTILIZATION.pdf",
+          "description": "6. 3019 - ITB_Attachment E_SMWD BUSINESS ENTERPRISE UTILIZATION",
+          "file_size": "545 KB",
+          "requires_login": false
+        },
+        {
+          "name": "7. 3019 - ITB_Attachment F_CONSTRUCTION EQUIPMENT.pdf",
+          "description": "7. 3019 - ITB_Attachment F_CONSTRUCTION EQUIPMENT",
+          "file_size": "59 KB",
+          "requires_login": false
+        },
+        {
+          "name": "8. 3019 - ITB_Attachment G_-_PWP_RATES_CLARK_COUNTY_2026-2027.pdf",
+          "description": "8. 3019 - ITB_Attachment G_-_PWP_RATES_CLARK_COUNTY_2026-2027",
+          "file_size": "1.01 MB",
+          "requires_login": false
+        },
+        {
+          "name": "9. 3019 - Volume One - BID_1_Attachment One _BID BOND.pdf",
+          "description": "9. 3019 - Volume One - BID_1_Attachment One _BID BOND",
+          "file_size": "56 KB",
+          "requires_login": false
+        },
+        {
+          "name": "10. 3019 - Volume One - BID_2_Attachment Two_5% LIST.pdf",
+          "description": "10. 3019 - Volume One - BID_2_Attachment Two_5% LIST",
+          "file_size": "178 KB",
+          "requires_login": false
+        },
+        {
+          "name": "11. 3019 - Volume One - Bid_3_Attachment Three_BUSINESS ENTITY TYPE.pdf",
+          "description": "11. 3019 - Volume One - Bid_3_Attachment Three_BUSINESS ENTITY TYPE",
+          "file_size": "86 KB",
+          "requires_login": false
+        },
+        {
+          "name": "12. 3019 - Volume One - Bid_4_Attachment Four_DISCLOSURE OF OWNERSHIP.pdf",
+          "description": "12. 3019 - Volume One - Bid_4_Attachment Four_DISCLOSURE OF OWNERSHIP",
+          "file_size": "103 KB",
+          "requires_login": false
+        },
+        {
+          "name": "13. 3019 - Volume One - Bid_5_Attachment Five_Bidders List.pdf",
+          "description": "13. 3019 - Volume One - Bid_5_Attachment Five_Bidders List",
+          "file_size": "127 KB",
+          "requires_login": false
+        },
+        {
+          "name": "14. 3019 - Volume One - Contract.pdf",
+          "description": "14. 3019 - Volume One - Contract",
+          "file_size": "116 KB",
+          "requires_login": false
+        },
+        {
+          "name": "15. 3019 - Volume One - Exhibit A - General Conditions Addendum 2.pdf",
+          "description": "15. 3019 - Volume One - Exhibit A - General Conditions Addendum 2",
+          "file_size": "1.24 MB",
+          "requires_login": false
+        }
+      ],
+      "detail_fetched": false
+    },
+    {
+      "id": "20778",
+      "bid_id": "20778",
+      "solicitation_no": "608139-26",
+      "title": "HARMON AVENUE, AUDRIE STREET TO LA MAR CIRCLE, KOVAL LANE - HARMON AVENUE TO ROCHELLE AVENUE",
+      "bid_type": "Clark County BID",
+      "agency": "Clark County, Nevada",
+      "issue_date": "11/24/2026",
+      "close_date_raw": "12/15/2026 02:15 PM (PT)",
+      "close_date": "2026-12-15T21:15:00.000Z",
+      "due_in_days": 16,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20778&SourceType=1",
+      "status": "Open",
+      "description": null,
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [],
+      "detail_fetched": false
+    },
+    {
+      "id": "20842",
+      "bid_id": "20842",
+      "solicitation_no": "IFB-27-0940",
+      "title": "CSN Collegewide E-Access",
+      "bid_type": "BID",
+      "agency": "College of Southern Nevada",
+      "issue_date": "11/14/2026",
+      "close_date_raw": "12/15/2026 03:00 PM (PT)",
+      "close_date": "2026-12-15T22:00:00.000Z",
+      "due_in_days": 16,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20842&SourceType=1",
+      "status": "Open",
+      "description": null,
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "BID ATTACHMENT 1 - BID DOCUMENT.pdf",
+          "description": "Bid Document",
+          "file_size": "265 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 2 - DRAFT CONTRACT.pdf",
+          "description": "Draft Contract",
+          "file_size": "393 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 3 - SCOPE OF WORK.pdf",
+          "description": "Scope of Work",
+          "file_size": "116 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 4A - GROUP 1 PLANS AND SPECIFICATIONS.pdf",
+          "description": "Group 1 Plans and Specifications, Project Manual",
+          "file_size": "15.39 MB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 4B - GROUP 2 PLANS AND SPECIFICATIONS.pdf",
+          "description": "Group 2 Plans and Specifications, Project Manual",
+          "file_size": "18.79 MB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 4C - GROUP 3 PLANS AND SPECIFICATIONS.pdf",
+          "description": "Group 3 Plans and Specifications, Project Manual",
+          "file_size": "27.37 MB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 5 SAMPLE INSURANCE.pdf",
+          "description": "Sample Insurance",
+          "file_size": "215 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 6 PAYMENT AND PERFORMANCE BOND.pdf",
+          "description": "Payment & Performance Bond",
+          "file_size": "224 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 7 CHANGE ORDER FORM.pdf",
+          "description": "Change Order Form",
+          "file_size": "93 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 8 LIST OF TIER 2 SUPPLIERS.pdf",
+          "description": "Tier 2 Suppliers",
+          "file_size": "543 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 9 5% LIST.pdf",
+          "description": "5% Subcontractor List",
+          "file_size": "439 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 10 1 % LIST.pdf",
+          "description": "1% Subcontractor List",
+          "file_size": "423 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 11 AFFIDAVIT.pdf",
+          "description": "Affidavit Pertaining to Preference Eligibility",
+          "file_size": "107 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 12 SCHEDULE OF VALUES.pdf",
+          "description": "Schedule of Values",
+          "file_size": "126 KB",
+          "requires_login": false
+        },
+        {
+          "name": "BID ATTACHMENT 13 BID SUBMITTAL CHECKLIST.pdf",
+          "description": "Bid Submittal Checklist",
+          "file_size": "280 KB",
+          "requires_login": false
+        }
+      ],
+      "detail_fetched": false
+    },
+    {
+      "id": "20900",
+      "bid_id": "20900",
+      "solicitation_no": "270100-RH",
+      "title": "Floyd Lamb Park Bike Trail Maintenance",
+      "bid_type": "RFI",
+      "agency": "City of Las Vegas, Nevada",
+      "issue_date": "11/24/2026",
+      "close_date_raw": "12/16/2026 01:30 PM (PT)",
+      "close_date": "2026-12-16T20:30:00.000Z",
+      "due_in_days": 17,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20900&SourceType=1",
+      "status": "Open",
+      "description": null,
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [],
+      "detail_fetched": false
+    },
+    {
+      "id": "20906",
+      "bid_id": "20906",
+      "solicitation_no": "5590-CB Addendum 3",
+      "title": "Exclusive Non-Alcoholic Beverage Provider For UNLV Events Centers",
+      "bid_type": "BID",
+      "agency": "UNLV (NSHE-Business Center South)",
+      "issue_date": "10/21/2026",
+      "close_date_raw": "12/16/2026 02:00 PM (PT)",
+      "close_date": "2026-12-16T21:00:00.000Z",
+      "due_in_days": 17,
+      "url": "https://nevada.ionwave.net/PublicDetail.aspx?bidID=20906&SourceType=1",
+      "status": "Open",
+      "description": "The Nevada System of Higher Education, on behalf of the University of Nevada Las Vegas (UNLV), is issuing an Invitation For Bid (IFB) soliciting bids for beverages for resale in the Thomas & Mack Center and Cox Pavilion (UNLV Event Centers). Selection resulting from this solicitation will be based on proposed price and needs of the Event Centers. See the Bid Document under Attachments tab for details, specifications and submittal instructions.",
+      "contact_name": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "documents": [
+        {
+          "name": "IFB 5590-CB Exclusive Non-Alcoholic Beverage Provider Bid Document final.pdf",
+          "description": "IFB 5590-CB Bid Document",
+          "file_size": "1.66 MB",
+          "requires_login": false
+        },
+        {
+          "name": "IFB 5590-CB Exclusive Beverage Provider EXHIBIT A (Form Contract) final.pdf",
+          "description": "IFB 5590-CB Exhibit A Form Contract",
+          "file_size": "256 KB",
+          "requires_login": false
+        },
+        {
+          "name": "5590-CB Addendum No. 1.pdf",
+          "description": "Addendum No. 1 (Questions & Answers)",
+          "file_size": "625 KB",
+          "requires_login": false
+        },
+        {
+          "name": "5590-CB Addendum No. 2.pdf",
+          "description": "Addendum No. 2 Opening Date Changed/Extended",
+          "file_size": "141 KB",
+          "requires_login": false
+        },
+        {
+          "name": "5590-CB Addendum No. 3.pdf",
+          "description": "Addendum No. 3 Annual Beverage Volumes",
+          "file_size": "167 KB",
+          "requires_login": false
+        }
+      ],
+      "detail_fetched": true
     }
   ]
 }
