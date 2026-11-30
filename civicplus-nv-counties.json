@@ -1,4 +1,74 @@
 {
-  "scraped_at": "2026-11-29T16:06:37.254Z",
-  "bids": []
+  "scraped_at": "2026-11-30T16:07:31.608Z",
+  "bids": [
+    {
+      "bid_id": "23",
+      "title": "Lyon County Courthouse Site Improvements - Yerington, NV",
+      "description": "NOTICE TO CONTRACTORS  INVITATION TO BID  INVITATION TO BID LYON COUNTY Site Improvements. Lyon County invites and will receive sealed bids for the Site  Improvements project...",
+      "status": "Open",
+      "closes": "9/17/2029 10:00 AM",
+      "detail_url": "https://www.lyon-county.org/bids.aspx?bidID=23",
+      "documents": [],
+      "county": "Lyon",
+      "jurisdiction_name": "Lyon County",
+      "city": "Yerington",
+      "source_base": "https://www.lyon-county.org/bids.aspx"
+    },
+    {
+      "bid_id": "247",
+      "title": "Carvers Arena Design and Engineering Services",
+      "description": "NOTICE OF REQUEST FOR RESPONSE NO. 2026-11         NOTICE IS HEREBY GIVEN  that the Nye County Board of Commissioners, on behalf of the County of Nye, State of Nevada, invites...",
+      "status": "Open",
+      "closes": "12/10/2026 2:00 PM",
+      "detail_url": "https://www.nyecountynv.gov/Bids.aspx?bidID=247",
+      "documents": [
+        {
+          "url": "https://www.nyecountynv.gov/DocumentCenter/View/52163"
+        },
+        {
+          "url": "https://www.nyecountynv.gov/DocumentCenter/View/52162"
+        },
+        {
+          "url": "https://www.nyecountynv.gov/DocumentCenter/View/52226"
+        }
+      ],
+      "county": "Nye",
+      "jurisdiction_name": "Nye County",
+      "city": "Tonopah",
+      "source_base": "https://www.nyecountynv.gov/Bids.aspx"
+    },
+    {
+      "bid_id": "88",
+      "title": "Humboldt County Library E-Rate Category Two Equipment",
+      "description": "Please post this bid posting with the associated documents: Humboldt County Library is seeking bids for Equipment. FCC Form 470 # 270004156 and all associated RFPs are...",
+      "status": "Open",
+      "closes": "1/6/2027 12:00 PM",
+      "detail_url": "https://www.humboldtcountynv.gov/Bids.aspx?bidID=88",
+      "documents": [],
+      "county": "Humboldt",
+      "jurisdiction_name": "Humboldt County",
+      "city": "Winnemucca",
+      "source_base": "https://www.humboldtcountynv.gov/Bids.aspx"
+    },
+    {
+      "bid_id": "87",
+      "title": "New All Wheel Drive Articulated Motor Grader",
+      "description": null,
+      "status": "Open",
+      "closes": "12/17/2026 10:00 AM",
+      "detail_url": "https://www.humboldtcountynv.gov/Bids.aspx?bidID=87",
+      "documents": [
+        {
+          "url": "https://www.humboldtcountynv.gov/DocumentCenter/View/9049"
+        },
+        {
+          "url": "https://www.humboldtcountynv.gov/DocumentCenter/View/9050"
+        }
+      ],
+      "county": "Humboldt",
+      "jurisdiction_name": "Humboldt County",
+      "city": "Winnemucca",
+      "source_base": "https://www.humboldtcountynv.gov/Bids.aspx"
+    }
+  ]
 }
