@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-01T14:04:58.823Z",
+  "scraped_at": "2026-12-02T14:04:59.996Z",
   "bids": [
     {
       "doc_id": "65DPS-S4095",
@@ -257,31 +257,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4086&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "72DOW-S4085",
-      "organization": "Department of Wildlife",
-      "buyer": "Annette Morfin",
-      "title": "Roof Decking for Habitat Structures",
-      "bid_opening_date": "12/01/2026 1:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "4631948b-c30e-4b93-b538-6d71c81abdb1",
-      "scope": "1.5&#034; B ROOF DECK 22 GA PRIMED GRAY 36&#034; CW INTERLOCKING MUST CALL FOR DELIVERY APPOINTMENT COLE HUSTEAD 775-338-4586",
-      "contact_org": "Purchasing Division",
-      "contact_email": "nvpurch@admin.nv.gov",
-      "contact_phone": "(775) 684-0170",
-      "attachments": [
-        {
-          "file_nbr": "19818",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "336393",
-          "name": "Terms-and-conditions-for-goods.pdf"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=72DOW-S4085&external=true&parentUrl=close"
     },
     {
       "doc_id": "43ADG-S4084",
@@ -621,31 +596,6 @@
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=80DOT-S4076&external=true&parentUrl=close"
     },
     {
-      "doc_id": "80DOT-S4075",
-      "organization": "Department of Transportation",
-      "buyer": "Heather Moon",
-      "title": "PLOWS",
-      "bid_opening_date": "12/01/2026 12:00 PM",
-      "status": "NDEQ027422",
-      "detail_fetched": true,
-      "csrf_token": "bd8feae4-8cb9-4f70-92ab-1ac7387876ba",
-      "scope": "PLOW: P/N: 990000710 - PARTS, SNOWPLOW, HENKE MODEL 30-60-12NV COMPLETE PER NEVADA DOT SPECIFICATIONS, INCLUDES THE FOLLOWING: MOLDBOARD; PUSH-FRAME; B-A HITCH; NO CUTTING EDGE REQUIRED; RUBBER SHIELD; WELDED STOP ON SWIVEL BOLT; PAINTED FLAT BLACK; NO MAILBOX CUT, NO 10&#034; OFFSET; UNIT NUMBER FOR SERIAL TAG UNITS: 2818, 2824, 2828",
-      "contact_org": "Purchasing Division",
-      "contact_email": "nvpurch@admin.nv.gov",
-      "contact_phone": "(775) 684-0170",
-      "attachments": [
-        {
-          "file_nbr": "19837",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "19830",
-          "name": "0000 Standard Terms and Conditions for Commodities"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=80DOT-S4075&external=true&parentUrl=close"
-    },
-    {
       "doc_id": "03AG-S4074",
       "organization": "Attorney General's Office",
       "buyer": "Annette Morfin",
@@ -877,6 +827,128 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=61GCB-S4067&external=true&parentUrl=close"
+    },
+    {
+      "doc_id": "70CNR-S4064",
+      "organization": "Department of Conservation and Natural Resources",
+      "buyer": "Mason Bondi",
+      "title": "Sustainable Materials Management Digital Workbooks and Learning Material",
+      "bid_opening_date": "12/08/2026 2:00 PM",
+      "status": "",
+      "detail_fetched": true,
+      "csrf_token": "86f8f7d4-257a-4e10-a6bd-b706d9a39734",
+      "scope": "The State of Nevada Purchasing Division, on behalf of Nevada Division of Environmental Protection (NDEP) Bureau of Sustainable Materials (BSMM) is seeking proposals from qualified vendors to provide Sustainable Materials Management Workbooks and Learning Materials for the State of Nevada. Please see the RFP and the Scope of Work in the &#039;Attachments&#039; tab for specification information.",
+      "contact_org": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "attachments": [
+        {
+          "file_nbr": "337641",
+          "name": "70CNR-S4064 Questions Answered~1.xlsx"
+        },
+        {
+          "file_nbr": "19810",
+          "name": "Quote Instructions"
+        },
+        {
+          "file_nbr": "335632",
+          "name": "70CNR-S4064 - Request-for-Proposals.pdf"
+        },
+        {
+          "file_nbr": "335168",
+          "name": "Terms-and-conditions-for-services~17.pdf"
+        },
+        {
+          "file_nbr": "335169",
+          "name": "Terms-and-conditions-for-goods~2.pdf"
+        },
+        {
+          "file_nbr": "335171",
+          "name": "70CNR-S4064 - NDEP Additional Terms and Conditions.pdf"
+        },
+        {
+          "file_nbr": "335172",
+          "name": "70CNR-S4064 - Standard-form-contract.docx"
+        },
+        {
+          "file_nbr": "335489",
+          "name": "70CNR-S4064 - Insurance Schedule.pdf"
+        },
+        {
+          "file_nbr": "335940",
+          "name": "70CNR-S4064 - Scope of Work~1.pdf"
+        },
+        {
+          "file_nbr": "335578",
+          "name": "70CNR-S4064 - Reference-Questionnaire.docx"
+        },
+        {
+          "file_nbr": "335579",
+          "name": "70CNR-S4064 - Cost Schedule.docx"
+        },
+        {
+          "file_nbr": "335580",
+          "name": "Certification-Regarding-Lobbying.pdf"
+        },
+        {
+          "file_nbr": "335581",
+          "name": "70CNR-S4064 - Vendor-Information-Response.pdf"
+        }
+      ],
+      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=70CNR-S4064&external=true&parentUrl=close"
+    },
+    {
+      "doc_id": "65DPS-S4063",
+      "organization": "Department of Public Safety",
+      "buyer": "Kasen Cornmesser",
+      "title": "Janitorial Services - Fernley NHP Substation",
+      "bid_opening_date": "12/02/2026 9:00 AM",
+      "status": "",
+      "detail_fetched": true,
+      "csrf_token": "b434f25e-3e2e-4ee2-af8b-6ef84cc3e97a",
+      "scope": "Please see cost schedule in attachments tab",
+      "contact_org": "NHP Headquarters",
+      "contact_email": "NHPPurchasing@dps.state.nv.us",
+      "contact_phone": "(775) 684-4488",
+      "attachments": [
+        {
+          "file_nbr": "19793",
+          "name": "Quote Instructions"
+        },
+        {
+          "file_nbr": "334716",
+          "name": "ATTACHMENT BB - Insurance Specifications~1.pdf"
+        },
+        {
+          "file_nbr": "334717",
+          "name": "ATTACHMENT CC - STANDARD FORM CONTRACT.pdf"
+        },
+        {
+          "file_nbr": "334718",
+          "name": "ATTACHMENT DD - 65DPS-S4063-Reference-Questionnaire-2026-11-04.pdf"
+        },
+        {
+          "file_nbr": "334719",
+          "name": "65DPS-S4063 Janitorial Services-Fernley Cost Schedule.pdf"
+        },
+        {
+          "file_nbr": "334722",
+          "name": "Certification-regarding-lobbying~8.pdf"
+        },
+        {
+          "file_nbr": "334723",
+          "name": "65DPS-S4063-site-visit-registration-2026-11-04.pdf"
+        },
+        {
+          "file_nbr": "337543",
+          "name": "ATTACHMENT AA_SCOPE OF WORK (UPDATED 11-18-26 at 1301)-Vendor Ack.pdf"
+        },
+        {
+          "file_nbr": "337544",
+          "name": "65DPS-S4063-request-for-proposals-updated 2026-11-18.pdf"
+        }
+      ],
+      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=65DPS-S4063&external=true&parentUrl=close"
     }
   ]
 }
