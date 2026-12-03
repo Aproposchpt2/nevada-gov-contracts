@@ -1,6 +1,16 @@
 {
-  "scraped_at": "2026-12-02T14:17:22.375Z",
+  "scraped_at": "2026-12-03T14:16:32.974Z",
   "solicitations": [
+    {
+      "project_number": "RFP #40-P-11-27-AA",
+      "project_type": "Request for Proposal",
+      "title": "Request for Proposal for Roof Design Consulting Services for the Washoe County School District",
+      "pre_bid_date": "N/A",
+      "question_deadline": "12/16/2026",
+      "due_date": "01/12/2027",
+      "status": "Active",
+      "postback_target": "ctl00$MainContent$grdUpcomingBids$ctl02$btnSelect"
+    },
     {
       "project_number": "RFB #26-B-09-27-SA",
       "project_type": "Request for Bid",
@@ -9,7 +19,7 @@
       "question_deadline": "11/10/2026",
       "due_date": "12/16/2026",
       "status": "Active",
-      "postback_target": "ctl00$MainContent$grdUpcomingBids$ctl02$btnSelect"
+      "postback_target": "ctl00$MainContent$grdUpcomingBids$ctl03$btnSelect"
     }
   ]
 }
