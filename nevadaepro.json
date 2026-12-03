@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-02T14:04:59.996Z",
+  "scraped_at": "2026-12-03T14:05:14.055Z",
   "bids": [
     {
       "doc_id": "65DPS-S4095",
@@ -567,35 +567,6 @@
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4077&external=true&parentUrl=close"
     },
     {
-      "doc_id": "80DOT-S4076",
-      "organization": "Department of Transportation",
-      "buyer": "Heather Moon",
-      "title": "35 TON DETACHABLE GOOSENECK TRAILER",
-      "bid_opening_date": "12/02/2026 12:00 PM",
-      "status": "NDEQ027423",
-      "detail_fetched": true,
-      "csrf_token": "6c70ef7c-40ef-408e-84c2-a9ee8c837819",
-      "scope": "35 TON DETACHABLE GOOSENECK LOWBED TRAILER W/ AIR FLIP TAIL --- PLEASE SEE ADDITIONAL SPECIFICATIONS IN THE &#039;ATTACHMENTS&#039; TAB. IAW SPECIFICATIONS AND CONFIGURATONS TO INCLUDE ALL STANDARD EQUIPMENT. UNIT SHALL BE MANUFACTURERS MOST CURRENT DESIGN. NO USED, DEMO OR DISCONTINUED MODELS WILL BE ACCEPTED. NDEQ027423/UNIT 3333/C767 - WASHOE COUNTY",
-      "contact_org": "Purchasing Division",
-      "contact_email": "nvpurch@admin.nv.gov",
-      "contact_phone": "(775) 684-0170",
-      "attachments": [
-        {
-          "file_nbr": "19837",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "19830",
-          "name": "0000 Standard Terms and Conditions for Commodities"
-        },
-        {
-          "file_nbr": "335422",
-          "name": "Specs - 35 Ton Detachable Gooseneck Trailer.docx"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=80DOT-S4076&external=true&parentUrl=close"
-    },
-    {
       "doc_id": "03AG-S4074",
       "organization": "Attorney General's Office",
       "buyer": "Annette Morfin",
@@ -898,57 +869,174 @@
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=70CNR-S4064&external=true&parentUrl=close"
     },
     {
-      "doc_id": "65DPS-S4063",
-      "organization": "Department of Public Safety",
-      "buyer": "Kasen Cornmesser",
-      "title": "Janitorial Services - Fernley NHP Substation",
-      "bid_opening_date": "12/02/2026 9:00 AM",
+      "doc_id": "44DOC-S4058",
+      "organization": "Department of Corrections",
+      "buyer": "Joel Wixon",
+      "title": "Vending Services",
+      "bid_opening_date": "12/16/2026 2:00 PM",
       "status": "",
       "detail_fetched": true,
-      "csrf_token": "b434f25e-3e2e-4ee2-af8b-6ef84cc3e97a",
-      "scope": "Please see cost schedule in attachments tab",
-      "contact_org": "NHP Headquarters",
-      "contact_email": "NHPPurchasing@dps.state.nv.us",
-      "contact_phone": "(775) 684-4488",
+      "csrf_token": "2cb3587d-4d0a-492a-963b-2ca4de9e311a",
+      "scope": "Vending Services - four year term with the option to renew for two additional one (1) year extensions.",
+      "contact_org": null,
+      "contact_email": null,
+      "contact_phone": null,
       "attachments": [
         {
-          "file_nbr": "19793",
+          "file_nbr": "333909",
+          "name": "44DOC-S4058 RFP~1.docx"
+        },
+        {
+          "file_nbr": "333343",
+          "name": "44DOC-S4058 Terms-and-conditions-for-services.pdf"
+        },
+        {
+          "file_nbr": "333342",
+          "name": "44DOC-S4058 Terms-and-conditions-for-goods.pdf"
+        },
+        {
+          "file_nbr": "333333",
+          "name": "44DOC-S4058 Scope of Work SOW~1.docx"
+        },
+        {
+          "file_nbr": "333346",
+          "name": "44DOC-S4058 Standard-form-contract.docx"
+        },
+        {
+          "file_nbr": "335901",
+          "name": "44DOC-S4058 Insurance Requirements.pdf"
+        },
+        {
+          "file_nbr": "333358",
+          "name": "44DOC-S4058-site-visit-registration.pdf"
+        },
+        {
+          "file_nbr": "333339",
+          "name": "44DOC-S4058 Contractor Background Check Application.docx"
+        },
+        {
+          "file_nbr": "333338",
+          "name": "44DOC-S4058 Contractor Security Regulations Acknowledgement Form (2-22).docx"
+        },
+        {
+          "file_nbr": "333335",
+          "name": "44DOC-S4058 NDOC Contractor and Volunteer PREA Questionnaire.pdf"
+        },
+        {
+          "file_nbr": "333334",
+          "name": "44DOC-S4058 PREA Zero Tolerance Policy and Reporting.docx"
+        },
+        {
+          "file_nbr": "333357",
+          "name": "44DOC-S4058-reference-questionnaire.docx"
+        },
+        {
+          "file_nbr": "333336",
+          "name": "44DOC-S4058 COST_COMMISSION SCHEDULE.docx"
+        },
+        {
+          "file_nbr": "333360",
+          "name": "44DOC-S4058 Certification-regarding-lobbying.pdf"
+        },
+        {
+          "file_nbr": "333359",
+          "name": "44DOC-S4058-Vendor-Information-Response.pdf"
+        },
+        {
+          "file_nbr": "19742",
           "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "334716",
-          "name": "ATTACHMENT BB - Insurance Specifications~1.pdf"
-        },
-        {
-          "file_nbr": "334717",
-          "name": "ATTACHMENT CC - STANDARD FORM CONTRACT.pdf"
-        },
-        {
-          "file_nbr": "334718",
-          "name": "ATTACHMENT DD - 65DPS-S4063-Reference-Questionnaire-2026-11-04.pdf"
-        },
-        {
-          "file_nbr": "334719",
-          "name": "65DPS-S4063 Janitorial Services-Fernley Cost Schedule.pdf"
-        },
-        {
-          "file_nbr": "334722",
-          "name": "Certification-regarding-lobbying~8.pdf"
-        },
-        {
-          "file_nbr": "334723",
-          "name": "65DPS-S4063-site-visit-registration-2026-11-04.pdf"
-        },
-        {
-          "file_nbr": "337543",
-          "name": "ATTACHMENT AA_SCOPE OF WORK (UPDATED 11-18-26 at 1301)-Vendor Ack.pdf"
-        },
-        {
-          "file_nbr": "337544",
-          "name": "65DPS-S4063-request-for-proposals-updated 2026-11-18.pdf"
         }
       ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=65DPS-S4063&external=true&parentUrl=close"
+      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=44DOC-S4058&external=true&parentUrl=close"
+    },
+    {
+      "doc_id": "41NHA-S4038",
+      "organization": "Nevada Health Authority",
+      "buyer": "Heather Moon",
+      "title": "Program of All Inclusive Care for the Elderly (PACE)",
+      "bid_opening_date": "12/10/2026 2:00 PM",
+      "status": "",
+      "detail_fetched": true,
+      "csrf_token": "a1701855-d53e-4e91-9966-a50e890fbb92",
+      "scope": "Please see Scope of Work located in the &#039;Attachments&#039; tab.",
+      "contact_org": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "attachments": [
+        {
+          "file_nbr": "335467",
+          "name": "41NHA-S4038-Request-for-Proposals Updated - 11-5.docx"
+        },
+        {
+          "file_nbr": "335468",
+          "name": "41NHA-S4038 - Attachment A- PACE Technical Proposal Questions Updated 11-5.docx"
+        },
+        {
+          "file_nbr": "335469",
+          "name": "Round 1 Questions-Answers.xlsx"
+        },
+        {
+          "file_nbr": "338089",
+          "name": "41NHA-S4038 - Attachment A- PACE Technical Proposal Questions Updated 11-23-26.docx"
+        },
+        {
+          "file_nbr": "338091",
+          "name": "41NHA-S4038-Request-for-Proposals Updated 11-23-26.docx"
+        },
+        {
+          "file_nbr": "338093",
+          "name": "Round 2 Questions - Answers~1.xlsx"
+        },
+        {
+          "file_nbr": "331170",
+          "name": "41NHA-S4038-Request-for-Proposals.docx"
+        },
+        {
+          "file_nbr": "331169",
+          "name": "41NHA-S4038 - SOW - 10-08.docx"
+        },
+        {
+          "file_nbr": "331097",
+          "name": "Terms-and-conditions-for-services~11.pdf"
+        },
+        {
+          "file_nbr": "330553",
+          "name": "Standard-form-contract~9.docx"
+        },
+        {
+          "file_nbr": "331009",
+          "name": "41NHA-S4038 - Insurance Schedule - RFP.docx"
+        },
+        {
+          "file_nbr": "330550",
+          "name": "41NHA-S4038 - Business Associate Addendum 07.01.25.docx"
+        },
+        {
+          "file_nbr": "330551",
+          "name": "41NHA-S4038 - Business Continuity Agreement 12.01.25.docx"
+        },
+        {
+          "file_nbr": "331100",
+          "name": "41NHA-S4038 - Attachment A- PACE Technical Proposal Questions.docx"
+        },
+        {
+          "file_nbr": "331101",
+          "name": "41NHA-S4038 - Attachment B - PACE Service Delivery Arrangements.docx"
+        },
+        {
+          "file_nbr": "331096",
+          "name": "41NHA-S4038-Reference-Questionnaire.docx"
+        },
+        {
+          "file_nbr": "330555",
+          "name": "Certification-regarding-lobbying~10.pdf"
+        },
+        {
+          "file_nbr": "330552",
+          "name": "41NHA-S4038-Vendor-Information-Response.pdf"
+        }
+      ],
+      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=41NHA-S4038&external=true&parentUrl=close"
     }
   ]
 }
