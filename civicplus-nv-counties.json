@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-03T16:09:46.667Z",
+  "scraped_at": "2026-12-04T16:07:26.604Z",
   "bids": [
     {
       "bid_id": "23",
@@ -33,6 +33,21 @@
         },
         {
           "url": "https://www.nyecountynv.gov/DocumentCenter/View/52243"
+        },
+        {
+          "url": "https://www.nyecountynv.gov/DocumentCenter/View/52249"
+        },
+        {
+          "url": "https://www.nyecountynv.gov/DocumentCenter/View/52252"
+        },
+        {
+          "url": "https://www.nyecountynv.gov/DocumentCenter/View/52253"
+        },
+        {
+          "url": "https://www.nyecountynv.gov/DocumentCenter/View/52250"
+        },
+        {
+          "url": "https://www.nyecountynv.gov/DocumentCenter/View/52251"
         }
       ],
       "county": "Nye",
