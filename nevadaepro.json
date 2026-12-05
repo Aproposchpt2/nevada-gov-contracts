@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T14:03:36.340Z",
+  "scraped_at": "2026-12-05T14:03:22.335Z",
   "bids": [
     {
       "doc_id": "65DPS-S4095",
@@ -718,35 +718,6 @@
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=40DHHS-S4071&external=true&parentUrl=close"
     },
     {
-      "doc_id": "43ADG-S4069",
-      "organization": "Adjutant General",
-      "buyer": "Theresa Sianez",
-      "title": "Northern Nevada - HVAC Maintenance Services",
-      "bid_opening_date": "12/04/2026 4:59 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "fdc71e79-da30-40a6-8c99-d555959aa627",
-      "scope": "The scope of work for HVAC services encompasses a comprehensive range of tasks aimed at ensuring optimal heating, ventilation, and air conditioning performance within residential, commercial, or industrial settings. This includes an initial assessment of existing HVAC systems to determine efficiency and compliance with current regulations. The services involve the installation of new HVAC units, including ductwork and associated components, ensuring proper sizing and configuration for maximum efficiency. Routine maintenance and repair services are integral to the scope, involving inspections, cleaning, and servicing of air filters, coils, and condensers, as well as checking refrigerant levels extends to all associated components, such as compressors, motors, evaporators, heat exchangers, exhaust fans, piping, ductwork and electrical connections to prevent system failures. The Contractor shall be available to provide emergency and on-call services to address urgent repair requests necessary to maintain mission-critical operations and facility safety. The Contractor must be capable of providing an expedited response for critical failures. For any deficient conditions observed during the performance of work that exceeds the original service request, the Contractor shall document and report them to the Office of the Military/Facility Supervisor with recommended corrective actions prior to proceeding. The provision of parts, materials, and chemicals, as well as purchasing from the Contractor shall also be included. Comprehensive documentation, including service reports and maintenance logs, will be provided to ensure transparency and accountability. All services will adhere to industry standards and local codes to guarantee safety and reliability.",
-      "contact_org": "OTAG State Admin",
-      "contact_email": "admin-mil@govmail.state.nv.us",
-      "contact_phone": "(775) 884-8457",
-      "attachments": [
-        {
-          "file_nbr": "19734",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "334844",
-          "name": "Northern Nevada HVAC Maintenance Services Invitation to Bid"
-        },
-        {
-          "file_nbr": "334845",
-          "name": "Northern Nevada HVAC Maintenance Services Scope of Work"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4069&external=true&parentUrl=close"
-    },
-    {
       "doc_id": "61GCB-S4067",
       "organization": "Gaming Control Board",
       "buyer": "Christian Armas",
@@ -1037,6 +1008,67 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=41NHA-S4038&external=true&parentUrl=close"
+    },
+    {
+      "doc_id": "10TCA-S4032",
+      "organization": "Department of Tourism And Cultural Affairs",
+      "buyer": "Annette Morfin",
+      "title": "HVAC Maintenance Service",
+      "bid_opening_date": "12/07/2026 1:00 PM",
+      "status": "",
+      "detail_fetched": true,
+      "csrf_token": "8cb710bf-09f8-4b7f-9514-86d618390602",
+      "scope": "HVAC MAINTENANCE SERVICE:",
+      "contact_org": "Administrators Office",
+      "contact_email": "dmhfiscal@nevadaculture.org",
+      "contact_phone": "(775) 687-7340",
+      "attachments": [
+        {
+          "file_nbr": "19634",
+          "name": "Quote Instructions"
+        },
+        {
+          "file_nbr": "337989",
+          "name": "10TCA-S4032 - Revised Scope of Work to be included on Amendment 1.docx"
+        },
+        {
+          "file_nbr": "338107",
+          "name": "10TCA-S4032 - Questions and Answers.docx"
+        },
+        {
+          "file_nbr": "335241",
+          "name": "Terms-and-conditions-for-services~13.pdf"
+        },
+        {
+          "file_nbr": "335257",
+          "name": "10TCA-S4032 - request-for-proposals~1.docx"
+        },
+        {
+          "file_nbr": "335243",
+          "name": "Standard-form-contract~11.docx"
+        },
+        {
+          "file_nbr": "335247",
+          "name": "10TCA-S4032 -  Insurance Schedule.docx"
+        },
+        {
+          "file_nbr": "335251",
+          "name": "10TCA-S4032 - reference-questionnaire.docx"
+        },
+        {
+          "file_nbr": "335283",
+          "name": "10TCA-S4032 - Cost Schedule~1.docx"
+        },
+        {
+          "file_nbr": "335248",
+          "name": "Certification-regarding-lobbying~12.pdf"
+        },
+        {
+          "file_nbr": "335252",
+          "name": "10TCA-S4032 - Vendor-Information-Response.pdf"
+        }
+      ],
+      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=10TCA-S4032&external=true&parentUrl=close"
     }
   ]
 }
