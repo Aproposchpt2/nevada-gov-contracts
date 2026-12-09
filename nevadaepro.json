@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-08T14:03:50.046Z",
+  "scraped_at": "2026-12-09T14:04:29.692Z",
   "bids": [
     {
       "doc_id": "65DPS-S4095",
@@ -296,76 +296,6 @@
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4084&external=true&parentUrl=close"
     },
     {
-      "doc_id": "70CNR-S4083",
-      "organization": "Department of Conservation and Natural Resources",
-      "buyer": "Heather Moon",
-      "title": "Clean Water Technical Assistance",
-      "bid_opening_date": "12/08/2026 2:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "2f2b9e86-93b5-44a2-96da-b0731fa095f5",
-      "scope": "There is no cost associated with this RFQ.",
-      "contact_org": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "attachments": [
-        {
-          "file_nbr": "19810",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "336231",
-          "name": "Scope of Work FY2027.docx"
-        },
-        {
-          "file_nbr": "336232",
-          "name": "Terms-and-conditions-for-services~19.pdf"
-        },
-        {
-          "file_nbr": "336234",
-          "name": "Standard-form-contract~12.docx"
-        },
-        {
-          "file_nbr": "336238",
-          "name": "Insurance Schedule~10.docx"
-        },
-        {
-          "file_nbr": "336233",
-          "name": "Certification-regarding-lobbying~14.pdf"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=70CNR-S4083&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "43ADG-S4082",
-      "organization": "Adjutant General",
-      "buyer": "Anthony Laskowski",
-      "title": "Cooling Tower Rebuild",
-      "bid_opening_date": "12/09/2026 12:00 AM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "5e6b774f-5249-47d5-affa-9fff4f31a26f",
-      "scope": "The scope of work for is as follows the contractor will provide all labor, parts, materials, equipment, and disposal of all job-related rubbish to completely rebuild two (2) BAC Cooling Towers based on the specifications below. All work must be quoted for straight time. Equipment to be Serviced: Model: BAC VTO-082/H, Serial Numbers: U108563801 / U108563802 Detailed Tasks: * Shut off cooling towers and perform standard Lockout/Tagout (LOTO) procedures. * Remove and discard all existing drift eliminators from both towers. * Remove and discard all existing fill media from both towers. * Sandblast all interior seams of the towers up to the drift eliminators. * Apply caulk and an elastomeric coating to all sandblasted seams. * Furnish and install new fill media into both towers. * Furnish and install new heavy-duty drift eliminators into both towers. * Remove and discard failing bearings on both towers (4 bearings total). * Furnish and install new bearings on both towers (replace pulley bushings as needed). * Replace access door gasket material to ensure a proper, secure seal. * Provide a detailed, documented inspection of the overall tower condition. * Confirm proper operation of the towers upon completion and thoroughly clean the jobsite.",
-      "contact_org": "OTAG State Admin",
-      "contact_email": "admin-mil@govmail.state.nv.us",
-      "contact_phone": "(775) 884-8457",
-      "attachments": [
-        {
-          "file_nbr": "19734",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "335928",
-          "name": "Cooling tower rebuild Scope of Work (002).docx"
-        },
-        {
-          "file_nbr": "335931",
-          "name": "Cooling Tower Rebuild-Invitation to Bid.doc"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4082&external=true&parentUrl=close"
-    },
-    {
       "doc_id": "04SOS-S4079",
       "organization": "Secretary of State's Office",
       "buyer": "Christian Armas",
@@ -417,64 +347,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=04SOS-S4079&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "43ADG-S4078",
-      "organization": "Adjutant General",
-      "buyer": "Anthony Laskowski",
-      "title": "OTAG ADA door Installation",
-      "bid_opening_date": "12/09/2026 12:00 AM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "d2133437-2753-4090-be2e-c72834973fb4",
-      "scope": "he State of Nevada, Office of the Military, is seeking bids/proposals from qualified contractors to provide and furnish and install Americans with Disabilities Act (ADA) compliant automatic doors at the main front entrance of the OTAG Oficce located in Carson City, Nevada Scope: The project scope includes, but is not limited to, the following components: * Removal & Disposal: Safely remove and dispose of existing manual storefront door hardware/doors as specified in the technical drawings. * ADA Installation: Install new commercial-grade aluminum storefront doors equipped with fully automatic, low-energy operators compliant with ADA and ANSI A156.19 standards. * Electrical & Controls: Run necessary electrical wiring from the nearest electrical panel to power the operators. Install interior and exterior wireless or hardwired ADA push-plate actuators and existing card readers. * Integration: Ensure the new door operators integrate seamlessly with the facility&#039;s existing access control and security systems. * Finishes & Seals: Provide appropriate weather-stripping, thresholds, and trim work to ensure a secure, weather-tight finish. * Testing & Certification: Perform complete system testing, calibration, and provide operational training to facility staff upon completion.",
-      "contact_org": "OTAG State Admin",
-      "contact_email": "admin-mil@govmail.state.nv.us",
-      "contact_phone": "(775) 884-8457",
-      "attachments": [
-        {
-          "file_nbr": "19734",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "335575",
-          "name": "ADA Door OTAG-Invitation to Bid.doc"
-        },
-        {
-          "file_nbr": "335576",
-          "name": "OTAG ADA Doors scope of Work (002).docx"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4078&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "43ADG-S4077",
-      "organization": "Adjutant General",
-      "buyer": "Anthony Laskowski",
-      "title": "ADA door Installation at CSMS",
-      "bid_opening_date": "12/09/2026 12:00 AM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "087a72aa-b873-4c02-a379-05e8562905ca",
-      "scope": "The State of Nevada, Office of the Military, is seeking bids/proposals from qualified contractors to provide and furnish and install Americans with Disabilities Act (ADA) compliant automatic doors at the main front entrance of the Combined Support Maintenance Shop (CSMS) located in Carson City, Nevada Scope: The project scope includes, but is not limited to, the following components: * Removal & Disposal: Safely remove and dispose of existing manual storefront door hardware/doors as specified in the technical drawings. * ADA Installation: Install new commercial-grade aluminum storefront doors equipped with fully automatic, low-energy operators compliant with ADA and ANSI A156.19 standards. * Electrical & Controls: Run necessary electrical wiring from the nearest electrical panel to power the operators. Install interior and exterior wireless or hardwired ADA push-plate actuators and existing card readers. * Integration: Ensure the new door operators integrate seamlessly with the facility&#039;s existing access control and security systems. * Finishes & Seals: Provide appropriate weather-stripping, thresholds, and trim work to ensure a secure, weather-tight finish. * Testing & Certification: Perform complete system testing, calibration, and provide operational training to facility staff upon completion.",
-      "contact_org": "OTAG State Admin",
-      "contact_email": "admin-mil@govmail.state.nv.us",
-      "contact_phone": "(775) 884-8457",
-      "attachments": [
-        {
-          "file_nbr": "19734",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "335568",
-          "name": "ADA Door Csms-Invitation to Bid.doc"
-        },
-        {
-          "file_nbr": "335569",
-          "name": "CSMS ADA Doors scope of Work (002).docx"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4077&external=true&parentUrl=close"
     },
     {
       "doc_id": "03AG-S4074",
@@ -614,75 +486,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=61GCB-S4067&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "70CNR-S4064",
-      "organization": "Department of Conservation and Natural Resources",
-      "buyer": "Mason Bondi",
-      "title": "Sustainable Materials Management Digital Workbooks and Learning Material",
-      "bid_opening_date": "12/08/2026 2:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "86f8f7d4-257a-4e10-a6bd-b706d9a39734",
-      "scope": "The State of Nevada Purchasing Division, on behalf of Nevada Division of Environmental Protection (NDEP) Bureau of Sustainable Materials (BSMM) is seeking proposals from qualified vendors to provide Sustainable Materials Management Workbooks and Learning Materials for the State of Nevada. Please see the RFP and the Scope of Work in the &#039;Attachments&#039; tab for specification information.",
-      "contact_org": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "attachments": [
-        {
-          "file_nbr": "337641",
-          "name": "70CNR-S4064 Questions Answered~1.xlsx"
-        },
-        {
-          "file_nbr": "19810",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "335632",
-          "name": "70CNR-S4064 - Request-for-Proposals.pdf"
-        },
-        {
-          "file_nbr": "335168",
-          "name": "Terms-and-conditions-for-services~17.pdf"
-        },
-        {
-          "file_nbr": "335169",
-          "name": "Terms-and-conditions-for-goods~2.pdf"
-        },
-        {
-          "file_nbr": "335171",
-          "name": "70CNR-S4064 - NDEP Additional Terms and Conditions.pdf"
-        },
-        {
-          "file_nbr": "335172",
-          "name": "70CNR-S4064 - Standard-form-contract.docx"
-        },
-        {
-          "file_nbr": "335489",
-          "name": "70CNR-S4064 - Insurance Schedule.pdf"
-        },
-        {
-          "file_nbr": "335940",
-          "name": "70CNR-S4064 - Scope of Work~1.pdf"
-        },
-        {
-          "file_nbr": "335578",
-          "name": "70CNR-S4064 - Reference-Questionnaire.docx"
-        },
-        {
-          "file_nbr": "335579",
-          "name": "70CNR-S4064 - Cost Schedule.docx"
-        },
-        {
-          "file_nbr": "335580",
-          "name": "Certification-Regarding-Lobbying.pdf"
-        },
-        {
-          "file_nbr": "335581",
-          "name": "70CNR-S4064 - Vendor-Information-Response.pdf"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=70CNR-S4064&external=true&parentUrl=close"
     },
     {
       "doc_id": "44DOC-S4058",
@@ -1022,63 +825,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=41NHA-S3992&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "10TCA-S3966",
-      "organization": "Department of Tourism And Cultural Affairs",
-      "buyer": "Annette Morfin",
-      "title": "Integrated Marketing Effectiveness Study",
-      "bid_opening_date": "12/08/2026 1:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "ff7d061d-1061-4d87-8314-db6eab7e6eef",
-      "scope": "INTEGRATED MARKETING EFFECTIVENESS STUDY SERVICES:",
-      "contact_org": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "attachments": [
-        {
-          "file_nbr": "19634",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "336249",
-          "name": "10TCA-S3966 - Questions and Answers.docx"
-        },
-        {
-          "file_nbr": "330906",
-          "name": "Terms-and-conditions-for-services~11.pdf"
-        },
-        {
-          "file_nbr": "330930",
-          "name": "10TCA-S3966 - request-for-proposals.docx"
-        },
-        {
-          "file_nbr": "330909",
-          "name": "Standard-form-contract~9.docx"
-        },
-        {
-          "file_nbr": "330907",
-          "name": "Attachment BB - Insurance Schedule~3.docx"
-        },
-        {
-          "file_nbr": "330932",
-          "name": "10TCA-S3966 - reference-questionnaire.docx"
-        },
-        {
-          "file_nbr": "330903",
-          "name": "10TCA-S3966 - Cost Schedule.docx"
-        },
-        {
-          "file_nbr": "330911",
-          "name": "Certification-regarding-lobbying~10.pdf"
-        },
-        {
-          "file_nbr": "330914",
-          "name": "10TCA-S3966 - Vendor-Information-Response.pdf"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=10TCA-S3966&external=true&parentUrl=close"
     }
   ]
 }
