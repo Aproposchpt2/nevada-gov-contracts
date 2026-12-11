@@ -1,6 +1,16 @@
 {
-  "scraped_at": "2026-12-10T14:15:07.733Z",
+  "scraped_at": "2026-12-11T14:15:13.842Z",
   "solicitations": [
+    {
+      "project_number": "RFQ #02-QF-07-27-TL",
+      "project_type": "Request for Formal Quote",
+      "title": "Carpet Extraction Services",
+      "pre_bid_date": "N/A",
+      "question_deadline": "12/21/2026",
+      "due_date": "01/15/2027",
+      "status": "Active",
+      "postback_target": "ctl00$MainContent$grdUpcomingBids$ctl02$btnSelect"
+    },
     {
       "project_number": "RFP #40-P-11-27-AA",
       "project_type": "Request for Proposal",
@@ -9,7 +19,7 @@
       "question_deadline": "12/16/2026",
       "due_date": "01/12/2027",
       "status": "Active",
-      "postback_target": "ctl00$MainContent$grdUpcomingBids$ctl02$btnSelect"
+      "postback_target": "ctl00$MainContent$grdUpcomingBids$ctl03$btnSelect"
     },
     {
       "project_number": "RFB #26-B-09-27-SA",
@@ -19,7 +29,7 @@
       "question_deadline": "11/10/2026",
       "due_date": "12/16/2026",
       "status": "Active",
-      "postback_target": "ctl00$MainContent$grdUpcomingBids$ctl03$btnSelect"
+      "postback_target": "ctl00$MainContent$grdUpcomingBids$ctl04$btnSelect"
     }
   ]
 }
