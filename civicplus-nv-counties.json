@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-11T16:08:35.805Z",
+  "scraped_at": "2026-12-12T16:07:32.817Z",
   "bids": [
     {
       "bid_id": "23",
@@ -13,6 +13,19 @@
       "jurisdiction_name": "Lyon County",
       "city": "Yerington",
       "source_base": "https://www.lyon-county.org/bids.aspx"
+    },
+    {
+      "bid_id": "77",
+      "title": "3C Recreational Complex Expansion – Covered Arena, Multi-use Building and Stock Covers",
+      "description": "Statements of Qualifications (SOQs) to provide Architectural/Engineering services related to the 3C Recreational Complex Project, more specifically the Rancharrah Covered...",
+      "status": "Open",
+      "closes": "1/8/2027 3:00 PM",
+      "detail_url": "https://www.churchillcountynv.gov/bids.aspx?bidID=77",
+      "documents": [],
+      "county": "Churchill",
+      "jurisdiction_name": "Churchill County",
+      "city": "Fallon",
+      "source_base": "https://www.churchillcountynv.gov/bids.aspx"
     },
     {
       "bid_id": "88",
