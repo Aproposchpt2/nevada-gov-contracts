@@ -1,39 +1,6 @@
 {
-  "scraped_at": "2026-12-11T14:04:40.267Z",
+  "scraped_at": "2026-12-12T14:04:02.065Z",
   "bids": [
-    {
-      "doc_id": "43ADG-S4092",
-      "organization": "Adjutant General",
-      "buyer": "Carlos Fuentes",
-      "title": "Solicitation Management Platform",
-      "bid_opening_date": "12/11/2026 4:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "8fd2fa09-7ec2-4767-b087-fe82164aa890",
-      "scope": "Provide, configure, and support a web-based platform for the Nevada Office of the Military to manage solicitations and associated contract records.",
-      "contact_org": "OTAG State Admin",
-      "contact_email": "admin-mil@govmail.state.nv.us",
-      "contact_phone": "(775) 884-8457",
-      "attachments": [
-        {
-          "file_nbr": "19734",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "337998",
-          "name": "SOW NGEM V1.pdf"
-        },
-        {
-          "file_nbr": "337999",
-          "name": "Invitation to Bid - Solicitation Platform.pdf"
-        },
-        {
-          "file_nbr": "338000",
-          "name": "Cost Schedule.xlsx"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4092&external=true&parentUrl=close"
-    },
     {
       "doc_id": "99SWC-S4091",
       "organization": "Statewide Contracts",
@@ -128,72 +95,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=04SOS-S4088&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "43ADG-S4087",
-      "organization": "Adjutant General",
-      "buyer": "Theresa Sianez",
-      "title": "Carson City, Fallon Boiler & Water Heater Maintenance Service",
-      "bid_opening_date": "12/11/2026 4:59 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "c2f3f7e9-6648-4404-8b9b-5ec376d5b830",
-      "scope": "The scope of work for boiler and water heater services encompasses a comprehensive range of tasks aimed at ensuring safety, energy efficiency, and a prolonged operational lifespan. Initial Assessment & Installation Ongoing maintenance and repair services extend to all units and their associated external components. Testing and Reporting Client Training and Handover The Contractor shall be available to provide emergency and on-call services to address urgent repair requests necessary to maintain mission-critical operations and facility safety. The Contractor must be capable of providing an expedited response for critical failures. For any deficient conditions observed during the performance of work that exceeds the original service request, the Contractor shall document and report them to the Office of the Military/Facility Supervisor with recommended corrective actions prior to proceeding. The provision of parts, materials, and chemicals, as well as purchasing from the Contractor shall also be included. Comprehensive documentation, including service reports and maintenance logs, will be provided to ensure transparency and accountability. All services will adhere to industry standards and local codes to guarantee safety and reliability.",
-      "contact_org": "OTAG State Admin",
-      "contact_email": "admin-mil@govmail.state.nv.us",
-      "contact_phone": "(775) 884-8457",
-      "attachments": [
-        {
-          "file_nbr": "19734",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "336492",
-          "name": "Carson City, Fallon Boiler Water Heater Maintenance Services ITB"
-        },
-        {
-          "file_nbr": "336493",
-          "name": "Carson City Fallon Boiler Water Heater Maintenance Services SOW"
-        },
-        {
-          "file_nbr": "336494",
-          "name": "Boilers Water Heater Photos"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4087&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "43ADG-S4086",
-      "organization": "Adjutant General",
-      "buyer": "Theresa Sianez",
-      "title": "Reno - Boiler & Water Heater Maintenance Service",
-      "bid_opening_date": "12/11/2026 4:59 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "2f0ff24e-7a9e-4582-b2e5-c2ba2e178620",
-      "scope": "The scope of work for boiler and water heater services encompasses a comprehensive range of tasks aimed at ensuring safety, energy efficiency, and a prolonged operational lifespan. Initial Assessment & Installation Ongoing maintenance and repair services extend to all units and their associated external components. Testing and Reporting Client Training and Handover The Contractor shall be available to provide emergency and on-call services to address urgent repair requests necessary to maintain mission-critical operations and facility safety. The Contractor must be capable of providing an expedited response for critical failures. For any deficient conditions observed during the performance of work that exceeds the original service request, the Contractor shall document and report them to the Office of the Military/Facility Supervisor with recommended corrective actions prior to proceeding. The provision of parts, materials, and chemicals, as well as purchasing from the Contractor shall also be included. Comprehensive documentation, including service reports and maintenance logs, will be provided to ensure transparency and accountability. All services will adhere to industry standards and local codes to guarantee safety and reliability.",
-      "contact_org": "OTAG State Admin",
-      "contact_email": "admin-mil@govmail.state.nv.us",
-      "contact_phone": "(775) 884-8457",
-      "attachments": [
-        {
-          "file_nbr": "19734",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "336482",
-          "name": "Reno Boiler Water Heater Maintenance Services ITB"
-        },
-        {
-          "file_nbr": "336483",
-          "name": "Reno Boiler Water Heater Maintenance Services Scope of Work"
-        },
-        {
-          "file_nbr": "336484",
-          "name": "Reno Boilers Water Heater Photos"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=43ADG-S4086&external=true&parentUrl=close"
     },
     {
       "doc_id": "04SOS-S4079",
