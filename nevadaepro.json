@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T14:04:31.950Z",
+  "scraped_at": "2026-12-15T14:04:18.440Z",
   "bids": [
     {
       "doc_id": "99SWC-S4091",
@@ -25,31 +25,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=99SWC-S4091&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "72DOW-S4090",
-      "organization": "Department of Wildlife",
-      "buyer": "Annette Morfin",
-      "title": "HABITAT GUZZLER MATERIALS",
-      "bid_opening_date": "12/14/2026 1:00 PM",
-      "status": "70DOW-R151424",
-      "detail_fetched": true,
-      "csrf_token": "e72f128e-df3d-476c-ad49-801dfdaf7d8c",
-      "scope": "2000 GALLON POLYETHYLENE LOW PROFILE STORAGE TANK. MUST BE 2000 GALLON CAPACITY AND 158&#034;L X 97-9&#034; W X 48.21&#034; H WITH LID. TANK ACCESS LID AND GASKET INCLUDED, NO RISER/EXTENTION NEEDED. DEN HARRTOG INDUSTRIES PART # ACT2000-LPB. DO NOT INSTALL ANY BULKHEAD FITTINGS. FREIGHT CALL COLE HUSTEAD 775-338-4586 FOR DELIVERY APPOINTMENT",
-      "contact_org": "Purchasing Division",
-      "contact_email": "nvpurch@admin.nv.gov",
-      "contact_phone": "(775) 684-0170",
-      "attachments": [
-        {
-          "file_nbr": "19818",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "337369",
-          "name": "Terms-and-conditions-for-goods~1.pdf"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=72DOW-S4090&external=true&parentUrl=close"
     },
     {
       "doc_id": "04SOS-S4088",
@@ -209,31 +184,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=03AG-S4074&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "40DHHS-S4071",
-      "organization": "Department of Human Services",
-      "buyer": "Annette Morfin",
-      "title": "Nevada Youth Training Center Quarterly Meat Solicitation",
-      "bid_opening_date": "12/14/2026 1:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "cbc39270-5f5f-4e4e-acb2-5ffb3cde66d9",
-      "scope": "GROUND BEEF: MAXIMUM 20% FAT CONTENT, NO SOSYBEAN HIGH PROTEIN ADDED, CHILLED, FREEZER WRAPPED, 10 LBS. PER PKG., IN ACCORDANCE W/ #136 EXCEPT MUST BE FROM U.S.. GRADE CHOICE BEEF.",
-      "contact_org": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "attachments": [
-        {
-          "file_nbr": "19719",
-          "name": "0000 Standard Terms and Conditions for Commodities"
-        },
-        {
-          "file_nbr": "19726",
-          "name": "Quote Instructions"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=40DHHS-S4071&external=true&parentUrl=close"
     },
     {
       "doc_id": "61GCB-S4067",
