@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-14T16:08:36.747Z",
+  "scraped_at": "2026-12-15T16:08:35.370Z",
   "bids": [
     {
       "bid_id": "23",
@@ -59,6 +59,19 @@
       "jurisdiction_name": "Humboldt County",
       "city": "Winnemucca",
       "source_base": "https://www.humboldtcountynv.gov/Bids.aspx"
+    },
+    {
+      "bid_id": "15",
+      "title": "JUSTICE CENTER PROJECT – CONSTRUCTION MANAGER AT RISK (CMAR) DELIVERY P5-33",
+      "description": "Storey County is requesting proposals from experienced Construction Managers at Risk (CMAR) to provide preconstruction and construction phase services for the new consolidated...",
+      "status": "Open",
+      "closes": "1/12/2027 1:00 PM",
+      "detail_url": "https://www.storeycounty.org/bids.aspx?bidID=15",
+      "documents": [],
+      "county": "Storey",
+      "jurisdiction_name": "Storey County",
+      "city": "Virginia City",
+      "source_base": "https://www.storeycounty.org/bids.aspx"
     }
   ]
 }
