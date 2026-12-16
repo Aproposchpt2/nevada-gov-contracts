@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-15T16:08:35.370Z",
+  "scraped_at": "2026-12-16T16:05:59.725Z",
   "bids": [
     {
       "bid_id": "23",
@@ -26,6 +26,23 @@
       "jurisdiction_name": "Churchill County",
       "city": "Fallon",
       "source_base": "https://www.churchillcountynv.gov/bids.aspx"
+    },
+    {
+      "bid_id": "89",
+      "title": "4H Extension Office Re-Roof",
+      "description": null,
+      "status": "Open",
+      "closes": "3/23/2027 12:00 PM",
+      "detail_url": "https://www.humboldtcountynv.gov/Bids.aspx?bidID=89",
+      "documents": [
+        {
+          "url": "https://www.humboldtcountynv.gov/DocumentCenter/View/9086"
+        }
+      ],
+      "county": "Humboldt",
+      "jurisdiction_name": "Humboldt County",
+      "city": "Winnemucca",
+      "source_base": "https://www.humboldtcountynv.gov/Bids.aspx"
     },
     {
       "bid_id": "88",
