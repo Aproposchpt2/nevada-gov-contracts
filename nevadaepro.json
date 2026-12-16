@@ -1,6 +1,27 @@
 {
-  "scraped_at": "2026-12-15T14:04:18.440Z",
+  "scraped_at": "2026-12-16T14:03:43.519Z",
   "bids": [
+    {
+      "doc_id": "80DOT-S4099",
+      "organization": "Department of Transportation",
+      "buyer": "Jeremy Redman",
+      "title": "Solicitation Waiver, Cont'd service/maint for existing anit-ice system on I-580",
+      "bid_opening_date": "12/28/2026 5:00 PM",
+      "status": "SW261202",
+      "detail_fetched": true,
+      "csrf_token": "f87a08cd-18e9-4945-932e-e38a0ad0e4c1",
+      "scope": "Cont&#039;d service/maint for existing anit-ice system on I-580",
+      "contact_org": null,
+      "contact_email": null,
+      "contact_phone": null,
+      "attachments": [
+        {
+          "file_nbr": "341417",
+          "name": "SW261202.pdf"
+        }
+      ],
+      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=80DOT-S4099&external=true&parentUrl=close"
+    },
     {
       "doc_id": "99SWC-S4091",
       "organization": "Statewide Contracts",
