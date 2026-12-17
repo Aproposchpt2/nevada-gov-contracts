@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T14:03:43.519Z",
+  "scraped_at": "2026-12-17T14:03:07.314Z",
   "bids": [
     {
       "doc_id": "80DOT-S4099",
@@ -146,67 +146,6 @@
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=04SOS-S4079&external=true&parentUrl=close"
     },
     {
-      "doc_id": "03AG-S4074",
-      "organization": "Attorney General's Office",
-      "buyer": "Annette Morfin",
-      "title": "Janitorial Services - Durango Drive",
-      "bid_opening_date": "12/16/2026 1:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "b6feceff-543e-4ff2-a379-c16be1d93df8",
-      "scope": "JANITORIAL SERVICES AT 5175 S. DURANGO DRIVE IN LAS VEGAS.",
-      "contact_org": "Attorney General's Office",
-      "contact_email": "agaccounting@ag.nv.gov",
-      "contact_phone": "(775) 684-1123",
-      "attachments": [
-        {
-          "file_nbr": "19587",
-          "name": "Quote Instructions.pdf"
-        },
-        {
-          "file_nbr": "336073",
-          "name": "Terms-and-conditions-for-services.pdf"
-        },
-        {
-          "file_nbr": "336084",
-          "name": "03AG-S4074 -request-for-proposals~1.docx"
-        },
-        {
-          "file_nbr": "336075",
-          "name": "Standard-form-contract.docx"
-        },
-        {
-          "file_nbr": "336077",
-          "name": "03AG-S4074 - Insurance Schedule.docx"
-        },
-        {
-          "file_nbr": "336087",
-          "name": "Scope of Work - Clean Version.docx"
-        },
-        {
-          "file_nbr": "336069",
-          "name": "03AG-S4074 - site-visit-registration.pdf"
-        },
-        {
-          "file_nbr": "336088",
-          "name": "04AG-S4074 - reference-questionnaire.docx"
-        },
-        {
-          "file_nbr": "336079",
-          "name": "Cost Schedule~3.docx"
-        },
-        {
-          "file_nbr": "336074",
-          "name": "Certification-regarding-lobbying.pdf"
-        },
-        {
-          "file_nbr": "336070",
-          "name": "03AG-S4074 - Vendor-Information-Response.pdf"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=03AG-S4074&external=true&parentUrl=close"
-    },
-    {
       "doc_id": "61GCB-S4067",
       "organization": "Gaming Control Board",
       "buyer": "Christian Armas",
@@ -258,87 +197,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=61GCB-S4067&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "44DOC-S4058",
-      "organization": "Department of Corrections",
-      "buyer": "Joel Wixon",
-      "title": "Vending Services",
-      "bid_opening_date": "12/16/2026 2:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "2cb3587d-4d0a-492a-963b-2ca4de9e311a",
-      "scope": "Vending Services - four year term with the option to renew for two additional one (1) year extensions.",
-      "contact_org": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "attachments": [
-        {
-          "file_nbr": "333909",
-          "name": "44DOC-S4058 RFP~1.docx"
-        },
-        {
-          "file_nbr": "333343",
-          "name": "44DOC-S4058 Terms-and-conditions-for-services.pdf"
-        },
-        {
-          "file_nbr": "333342",
-          "name": "44DOC-S4058 Terms-and-conditions-for-goods.pdf"
-        },
-        {
-          "file_nbr": "333333",
-          "name": "44DOC-S4058 Scope of Work SOW~1.docx"
-        },
-        {
-          "file_nbr": "333346",
-          "name": "44DOC-S4058 Standard-form-contract.docx"
-        },
-        {
-          "file_nbr": "335901",
-          "name": "44DOC-S4058 Insurance Requirements.pdf"
-        },
-        {
-          "file_nbr": "333358",
-          "name": "44DOC-S4058-site-visit-registration.pdf"
-        },
-        {
-          "file_nbr": "333339",
-          "name": "44DOC-S4058 Contractor Background Check Application.docx"
-        },
-        {
-          "file_nbr": "333338",
-          "name": "44DOC-S4058 Contractor Security Regulations Acknowledgement Form (2-22).docx"
-        },
-        {
-          "file_nbr": "333335",
-          "name": "44DOC-S4058 NDOC Contractor and Volunteer PREA Questionnaire.pdf"
-        },
-        {
-          "file_nbr": "333334",
-          "name": "44DOC-S4058 PREA Zero Tolerance Policy and Reporting.docx"
-        },
-        {
-          "file_nbr": "333357",
-          "name": "44DOC-S4058-reference-questionnaire.docx"
-        },
-        {
-          "file_nbr": "333336",
-          "name": "44DOC-S4058 COST_COMMISSION SCHEDULE.docx"
-        },
-        {
-          "file_nbr": "333360",
-          "name": "44DOC-S4058 Certification-regarding-lobbying.pdf"
-        },
-        {
-          "file_nbr": "333359",
-          "name": "44DOC-S4058-Vendor-Information-Response.pdf"
-        },
-        {
-          "file_nbr": "19742",
-          "name": "Quote Instructions"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=44DOC-S4058&external=true&parentUrl=close"
     },
     {
       "doc_id": "41NHA-S3992",
