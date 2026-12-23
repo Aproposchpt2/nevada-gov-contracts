@@ -1,34 +1,66 @@
 {
-  "scraped_at": "2026-12-22T14:03:29.758Z",
+  "scraped_at": "2026-12-23T14:03:19.044Z",
   "bids": [
     {
-      "doc_id": "44DOC-S4101",
-      "organization": "Department of Corrections",
-      "buyer": "Annette Morfin",
-      "title": "Alfalfa Hay",
-      "bid_opening_date": "01/05/2027 1:00 PM",
+      "doc_id": "70CNR-S4100",
+      "organization": "Department of Conservation and Natural Resources",
+      "buyer": "Mason Bondi",
+      "title": "Composting Regulations and Permitting Analysis",
+      "bid_opening_date": "01/26/2027 2:00 PM",
       "status": "",
       "detail_fetched": true,
-      "csrf_token": "f83e4361-0a8d-4019-8051-98f7808a5c2e",
-      "scope": "ALFALFA HAY: LARGE BALES; PER ALL SPECIFICATIONS AND REQUIREMENTS ATTACHED IN THE ATTACHMENTS TAB.",
-      "contact_org": "Purchasing Division",
-      "contact_email": "nvpurch@admin.nv.gov",
-      "contact_phone": "(775) 684-0170",
+      "csrf_token": "338e6584-ca01-4161-b1e7-3f1224ccd758",
+      "scope": "The State of Nevada Purchasing Division, on behalf of Nevada Division of Environmental Protection (NDEP) is seeking proposals from qualified vendors to provide Composting Regulations and Permitting Analysis for the State of Nevada. Please see the RFP and the Scope of Work in the &#039;Attachments&#039; tab for specification information.",
+      "contact_org": null,
+      "contact_email": null,
+      "contact_phone": null,
       "attachments": [
         {
-          "file_nbr": "19735",
-          "name": "0000 Standard Terms and Conditions for Commodities"
-        },
-        {
-          "file_nbr": "19742",
+          "file_nbr": "19810",
           "name": "Quote Instructions"
         },
         {
-          "file_nbr": "342376",
-          "name": "HORSE HAY SPECIFICATIONS .docx"
+          "file_nbr": "342459",
+          "name": "70CNR-S4100 -Request-For-Proposals.pdf"
+        },
+        {
+          "file_nbr": "342110",
+          "name": "Terms-and-conditions-for-services~20.pdf"
+        },
+        {
+          "file_nbr": "342111",
+          "name": "NDEP Additional Terms and Conditions.pdf"
+        },
+        {
+          "file_nbr": "342229",
+          "name": "70CNR-S4100 - Standard-Form-Contract.docx"
+        },
+        {
+          "file_nbr": "342233",
+          "name": "70CNR-S4100 - Insurance Schedule.pdf"
+        },
+        {
+          "file_nbr": "342458",
+          "name": "70CNR-S4100 - Scope of Work.pdf"
+        },
+        {
+          "file_nbr": "342235",
+          "name": "70CNR-S4100 -Reference-Questionnaire.docx"
+        },
+        {
+          "file_nbr": "342238",
+          "name": "70CNR-S4100 - Cost Schedule.pdf"
+        },
+        {
+          "file_nbr": "342239",
+          "name": "Certification-Regarding-Lobbying~1.pdf"
+        },
+        {
+          "file_nbr": "342240",
+          "name": "70CNR-S4100 -Vendor-Information-Response.pdf"
         }
       ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=44DOC-S4101&external=true&parentUrl=close"
+      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=70CNR-S4100&external=true&parentUrl=close"
     },
     {
       "doc_id": "80DOT-S4099",
