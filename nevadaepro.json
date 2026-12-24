@@ -1,6 +1,35 @@
 {
-  "scraped_at": "2026-12-23T14:03:19.044Z",
+  "scraped_at": "2026-12-24T14:03:13.102Z",
   "bids": [
+    {
+      "doc_id": "24VS-S4102",
+      "organization": "Department of Veterans Services",
+      "buyer": "Ed kochendarfer",
+      "title": "2026 Compact Excavator",
+      "bid_opening_date": "01/12/2027 2:00 PM",
+      "status": "",
+      "detail_fetched": true,
+      "csrf_token": "970803d3-b9a0-40c0-bc19-9a92d1f4b0c1",
+      "scope": "2026 Compact Excavator- See specifications in attachments tab",
+      "contact_org": "Purchasing Division",
+      "contact_email": "nvpurch@admin.nv.gov",
+      "contact_phone": "(775) 684-0170",
+      "attachments": [
+        {
+          "file_nbr": "19690",
+          "name": "Quote Instructions"
+        },
+        {
+          "file_nbr": "342493",
+          "name": "2026 Compact Excavator Specifications"
+        },
+        {
+          "file_nbr": "342495",
+          "name": "Standard Terms and Conditions for Commodities"
+        }
+      ],
+      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=24VS-S4102&external=true&parentUrl=close"
+    },
     {
       "doc_id": "70CNR-S4100",
       "organization": "Department of Conservation and Natural Resources",
