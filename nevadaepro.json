@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-24T14:03:13.102Z",
+  "scraped_at": "2026-12-25T14:03:09.830Z",
   "bids": [
     {
       "doc_id": "24VS-S4102",
@@ -111,31 +111,6 @@
         }
       ],
       "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=80DOT-S4099&external=true&parentUrl=close"
-    },
-    {
-      "doc_id": "99SWC-S4091",
-      "organization": "Statewide Contracts",
-      "buyer": "Christian Armas",
-      "title": "Data Colocation Center RFI",
-      "bid_opening_date": "12/24/2026 2:00 PM",
-      "status": "",
-      "detail_fetched": true,
-      "csrf_token": "28287d68-61ba-4b51-b9b8-c8be39df135d",
-      "scope": "Data Colocation Center",
-      "contact_org": null,
-      "contact_email": null,
-      "contact_phone": null,
-      "attachments": [
-        {
-          "file_nbr": "19561",
-          "name": "Quote Instructions"
-        },
-        {
-          "file_nbr": "337824",
-          "name": "99SWC-S4091 RFI.docx"
-        }
-      ],
-      "detail_url": "https://nevadaepro.com/bso/external/bidDetail.sda?docId=99SWC-S4091&external=true&parentUrl=close"
     },
     {
       "doc_id": "41NHA-S3992",
